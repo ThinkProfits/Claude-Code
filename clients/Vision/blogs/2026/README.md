@@ -56,3 +56,11 @@ Semrush had no API units on 2026-11-30, so there was no PAA pull. The FAQs come 
 Open rule conflict: Andrew's CLIENT.md feedback (2026-10-30) says no inline image notes and no placeholders, while `memory/client-facing-blog-drafts.md` (2026-11-10) asks for inline `[IMAGE: ...]` notes. These drafts keep the image notes.
 
 Live-site issues found: `/fortisbc-rebate-deadlines-2025/` and `/plumbing-heating-rebates/` are stale. `/smart-ways-to-save-on-air-conditioning-and-heating-costs/` offers a "free evaluation". The emergency plumber page has a stray furnace line. Details are in the notes files.
+
+## Drive and masterlist (2026-11-30)
+
+Reviewed drafts are uploaded as Google Docs to the client blog folder, and the masterlist rows are set to "Needs PM Review" with the Doc linked. If you edit a `.md` here, update its Google Doc too, because they don't sync.
+
+- Nov: [drain smell](https://docs.google.com/document/d/1PuNPjI1fu8g8XoFJvN3Bk95bpT4BE-luNMsrDbIz0jA/edit) · [no hot water](https://docs.google.com/document/d/1gYazH8BGXA5jV6mcxwoqVmaHmYCPbd160wjbUask_JY/edit) · [clogged pipe](https://docs.google.com/document/d/1mQ0paL8lXSOFOpPAls_3MJSp1JW1pg2shTw3JOozwzk/edit) · [gas bill](https://docs.google.com/document/d/1yeYnVnSm3xKD-GdSWDeEiAInIrmEhyfMscgK_Ccih3w/edit)
+- Dec: [tankless cost](https://docs.google.com/document/d/1uTwCw0N1vxI2R42tRZkTLzUdPGcaA51GP3atw_0bKqw/edit) · [vacant property](https://docs.google.com/document/d/1-bWiAcMWINhlH3mkPJOLxlmFEUgMPLxiEoC2yGr3QJg/edit) · [gas meter](https://docs.google.com/document/d/1v14_Q3lrkk97AwpHGDKWK3h3_q8F8sb8mvaoDi44Gk0/edit) · [slow hot water](https://docs.google.com/document/d/1Ufl_LC2IYpgHJDpi52Rk-c7UbIbbIIBoWHkE_v9AFak/edit)
+- Masterlist: Vision tab rows 92-99, column E.

@@ -31,3 +31,9 @@ The October draft is uploaded to Drive as a Google Doc: [October 2026 draft](htt
 - **Nov** draft: internal sections moved out of the client file into [internal-notes/2026-11-wildfire-evacuation-planning-notes.md](internal-notes/2026-11-wildfire-evacuation-planning-notes.md); two review passes applied (log in that file); `.docx` rebuilt. The Google Doc (if one exists) is not updated.
 - The Oct post is live at /blog/what-to-look-for-when-hiring-a-wildfire-mitigation-consultant/ (the slug in the table above 404s). The Oct `.md` still has its scope line and internal sections inline; not touched in this pass.
 - Semrush had no API units on 2026-11-30 either, so still no PAA pull for any of the three posts.
+
+## Drive and masterlist (2026-11-30)
+
+Reviewed drafts are uploaded as Google Docs to the client blog folder, and the masterlist rows are set to "Needs PM Review" with the Doc linked. If you edit a `.md` here, update its Google Doc too, because they don't sync.
+
+- [Nov v2 (reviewed)](https://docs.google.com/document/d/1Q5G2ojO_FWnFRX9pEuGJxSDBRnOuSgzrd-sVPmOKBbU/edit) replaces the pre-review Doc `1jctnkMA9a4IvdfUlaqOaHWjjZZjWs7vuoBs-HeeFwvs` (2026-10-23), which can be trashed. · [Dec](https://docs.google.com/document/d/1hskikzbAoaRZ6w-b3-U3fRQtzDoYXa8r6C1agQPSCE8/edit). These are masterlist rows 32-33, column F.

@@ -25,3 +25,10 @@ Nothing here is published. Flow: PM review, then Colin (technical facts), then T
 - Keyword volumes: Google Ads Keyword Planner, Canada, 2026-10-23 (Semrush API units exhausted). Masterlist figures were Semrush.
 - The four posts link to each other and to /services/navien/. Publish boiler + furnace together and heat pump + AC together, or hold the sibling links until both are live. The /services/navien/ hub rewrite should link to all four.
 - Heat pump and AC posts must wait until the "installs only / refer repairs elsewhere" copy is removed from the live AC and heat pump pages (see ../../CARD.md and ../../page-update-ac-heat-pump-repair-2026-10-16.md).
+
+## Drive and masterlist (2026-11-30)
+
+Reviewed drafts are uploaded as Google Docs to the client blog folder, and the masterlist rows are set to "Needs PM Review" with the Doc linked. If you edit a `.md` here, update its Google Doc too, because they don't sync.
+
+- [Nov #2 boiler vs furnace](https://docs.google.com/document/d/118WFXimQpdlUxY1z0LommrbTGcGYXMOqGuvsv6jRb_4/edit) · [Dec #1 new furnace cost](https://docs.google.com/document/d/1HqKWmATrNiWLaWh6ATyf5nuEGVXgQhyA1oMzm0ECzb0/edit) · [Dec #2 furnace smells](https://docs.google.com/document/d/1DTkDI5-YoSw03-ifBzOgMXSbb6QxynPA5yf2e71dQOU/edit). These are masterlist rows 85-87 (proposed-topics list), column I. The month slots are an assumption, so the PM needs to confirm them.
+- The Nov #1 Google Doc (row 84) was not touched. Mirror the 4 review fixes from `internal-notes/2026-11-furnace-blowing-cold-air-notes.md` into it by hand.

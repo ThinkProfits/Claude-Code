@@ -31,3 +31,9 @@ The October draft is uploaded to Drive as a Google Doc: [October 2026 draft](htt
 - **`/blog/` is now live.** The post sitemap lists `/blog/tow-truck-cost-bc/`, `/blog/flatbed-vs-regular-tow-truck/` and `/blog/blog-car-stuck-in-snow/` (2026-11-30). The motorcycle, breakdown and winter tire posts are live as pages at `/blog-motorcycle-towing/`, `/blog-highway-breakdown-safety-bc/` and `/blog-bc-winter-tire-chain-law/`.
 - **Semrush was out of API units** on 2026-11-30, so the December volumes are Keyword Planner (Canada) and there's no PAA pull yet.
 - Nothing uploaded to Drive, nothing published, masterlist not edited.
+
+## Drive and masterlist (2026-11-30)
+
+Reviewed drafts are uploaded as Google Docs to the client blog folder, and the masterlist rows are set to "Needs PM Review" with the Doc linked. If you edit a `.md` here, update its Google Doc too, because they don't sync.
+
+- [Nov v2 (reviewed)](https://docs.google.com/document/d/1SZQe_eSQmZQbdWR81N2ZmBalFSCArL6KOa7bSz50mes/edit) replaces the pre-review Doc `1a3382epWIMEOS6bvD_z3jx50nIOR4tHlf8yo1_XMRZo` (2026-10-22), which can be trashed. · [Dec](https://docs.google.com/document/d/1sjnhHf0tsuw0sPDOC1WsXchHBTeCyU0NWz9hcOKihsc/edit). These are masterlist rows 9-10, column F.

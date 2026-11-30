@@ -21,3 +21,9 @@ The October draft is uploaded to Drive as a Google Doc: [October 2026 draft](htt
 - Client-facing `.md`/`.docx`/`-wp-paste.html` files now hold only title tag, meta, slug, keywords/intent and the post (memory `client-facing-blog-drafts`). The scope line, GBP post, social posts, implementation notes and review-pass logs live in [internal-notes/](internal-notes/). The November draft was split on 2026-11-30; the October draft still carries its internal sections in the client file and has not been split.
 - December 2026 draft added (BLOG Masterlist, Munro tab, December row, approved). Volumes from the Keyword Planner MCP (Canada), 2026-11-30; Semrush had no API units.
 - November draft revised in two review passes on 2026-11-30 (tone and statutory-wording fixes, H1 now "What Is the Difference?"). If its Google Doc exists, update it to match.
+
+## Drive and masterlist (2026-11-30)
+
+Reviewed drafts are uploaded as Google Docs to the client blog folder, and the masterlist rows are set to "Needs PM Review" with the Doc linked. If you edit a `.md` here, update its Google Doc too, because they don't sync.
+
+- [Nov v2 (reviewed)](https://docs.google.com/document/d/1fWr6e8ZAY41Ww1cuU0GTsztTV6ri-w6pOMjcOhpjDIQ/edit) replaces the pre-review Doc `1gBx_3GKx4RPzi-qUdZZgdOLU7BZ8SocsazVY2Q9L4J0` (2026-10-22), which can be trashed. · [Dec](https://docs.google.com/document/d/1vILxBXT99RZWF3Uh6tzN7mBP7GG9Ed1WJptMAs40LVA/edit). These are masterlist rows 32-33, column F.

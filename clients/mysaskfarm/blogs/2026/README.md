@@ -28,3 +28,10 @@ The October draft is uploaded to Drive as a Google Doc: [October 2026 draft](htt
 - December draft written in the new two-file format (client draft here, internal notes in `clients/mysaskfarm/internal-notes/`). Two review passes logged in its notes file.
 - November draft (already with the client) got error fixes only: four internal links that 404 or redirect after the move to `/blog/` URLs, the LCGE "under proposed changes" qualifier, and CRA's definition of a child. Change log for mirroring into the client's Google Doc: `clients/mysaskfarm/internal-notes/2026-11-farm-succession-capital-gains-notes.md`.
 - Live posts now sit under `/blog/` (e.g. `/blog/how-much-farmland-acre/`), so the slugs in this table publish with that prefix.
+
+## Drive and masterlist (2026-11-30)
+
+Reviewed drafts are uploaded as Google Docs to the client blog folder, and the masterlist rows are set to "Needs PM Review" with the Doc linked. If you edit a `.md` here, update its Google Doc too, because they don't sync.
+
+- [Dec](https://docs.google.com/document/d/17COQri3dNDKqj2VjgGUk_SQ75XNxh_DJQF2BArczj7M/edit), masterlist row 8, column F.
+- The Nov post is already with the client, so its Doc was not touched. Mirror the find/replace fixes in `internal-notes/2026-11-farm-succession-capital-gains-notes.md` into the client Doc by hand.
