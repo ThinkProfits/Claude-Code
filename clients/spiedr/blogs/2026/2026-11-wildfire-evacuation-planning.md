@@ -1,5 +1,3 @@
-> **EDITOR ONLY (remove before publishing):** Planning guide (how-to) for operators of large properties and remote operations in BC (camps, industrial sites, resorts, ranches, remote communities) on building a wildfire evacuation plan: official BC evacuation stages and site triggers, egress routes, headcount and WorkSafeBC duties, communications, shutdown and protecting structures left behind, and testing the plan. It does not repeat the homeowner evacuation-alert checklist or the drills post.
-
 **Title tag:** Wildfire Evacuation Planning for Large BC Sites | SPIEDR (56 characters)
 
 **Meta description:** Wildfire evacuation planning for camps, resorts and remote BC sites: set triggers, map exits, account for every worker and protect what you leave behind. (153 characters)
@@ -18,8 +16,6 @@
 
 [IMAGE: Aerial or ridge-top photo of a remote BC work camp or resort with a single access road through timber | alt: Remote BC work camp with one access road, the kind of site that needs wildfire evacuation planning | file: wildfire-evacuation-planning-remote-site-bc.jpg]
 
-*Image note: use real SPIEDR photos from the media library (or a client site photo with permission) only. Never use AI-generated images, and no images with overlaid text.*
-
 A homeowner's evacuation plan fits on a fridge magnet. A wilderness lodge with 60 guests, a work camp at the end of a forestry service road or a ranch with livestock and fuel storage needs a lot more. Large properties and remote operations take longer to empty, often depend on one road and frequently sit beyond cell coverage and quick fire department response. This guide covers wildfire evacuation planning for those sites in BC: how the official alert and order system works, why you should set your own earlier triggers, and how to handle exits, headcounts, communications, shutdown and the buildings you leave behind. If you're looking for the household checklist instead, our post on [what to do under a wildfire evacuation alert](https://www.spiedr.com/blog/what-to-do-in-a-wildfire-evacuation/) covers it.
 
 ## How Evacuations Work in BC
@@ -30,7 +26,7 @@ The province uses three stages, set out in PreparedBC's [emergency evacuee guida
 
 - **Evacuation Alert:** be ready to leave on short notice. For a large site, your plan should already be well underway by this stage.
 - **Evacuation Order:** you are at risk and must leave the area immediately. PreparedBC warns that staying in an area under an order puts you, your family and first responders in danger.
-- **Evacuation Rescinded:** the risk to life and safety has passed. Some sites may still face road closures or restricted access, so plan the return as carefully as the exit.
+- **Evacuation Rescinded:** the risk to life and safety has passed. For a large site, plan the return as carefully as the exit, including who checks buildings, fuel and equipment before staff and guests come back.
 
 There is also a tactical evacuation, used when a sudden threat leaves no time for written warnings and often coordinated by the RCMP or local police. A remote site should assume it could get very little warning and plan for that case.
 
@@ -48,7 +44,7 @@ A tiered approach works well for most operations:
 
 ## Map Every Way Out, and Plan for Losing One
 
-Your egress route is the single most important variable on a remote site. Many camps, ranches and resorts in the BC Interior rely on one road, and that road may run through the same timber the fire is burning.
+Your egress route is the single most important variable on a remote site. Camps, ranches and resorts in the BC Interior often rely on one road, and that road may run through the same timber the fire is burning.
 
 Map your primary route and at least one alternate, even if the alternate is rough or seasonal. Note every gate, bridge, cattle guard and pinch point, and who holds the keys. Drive both routes before fire season and record how long they take with your actual vehicle mix, including buses or crew trucks pulling trailers.
 
@@ -78,7 +74,7 @@ Large operations rarely empty out by just locking the door. Fuel tanks, generato
 
 List each shutdown task in order, the person responsible and how long it takes. Match vehicle seats to your peak headcount, including guests and contractors, and decide in advance what happens to livestock or equipment that can't move in time. Our post on [wildfire protection for farms and ranches in BC](https://www.spiedr.com/blog/wildfire-protection-farms-ranches-bc/) covers the agricultural side in more depth.
 
-The last step before leaving is protecting the structures you can't take with you. Sprinkler systems that run without anyone on site, such as [structure protection units](https://www.spiedr.com/structural-protection-unit/), roof sprinklers or a [1 KM WETLINE™](https://www.spiedr.com/sprinkler-trailers/1-km-wetline/) along a perimeter, should be staged and tested before fire season so starting them is a five-minute task during the Prepare stage, not an hour-long scramble. Water supply, pump fuel and who starts the system all belong in the written plan. Sprinklers improve a building's odds, but no system guarantees a structure will survive, which is why people always leave first.
+The last step before leaving is protecting the structures you can't take with you. Sprinkler systems that run without anyone on site, such as [structure protection units](https://www.spiedr.com/structural-protection-unit/), roof sprinklers or a [1 KM WETLINE™](https://www.spiedr.com/sprinkler-trailers/1-km-wetline/) along a perimeter, should be staged and tested before fire season so starting them is a quick, practised task during the Prepare stage rather than a scramble. [SPIEDR TO CONFIRM: that structure protection units, roof sprinklers and the 1 KM WETLINE™ can be positioned as running unattended once started.] Water supply, pump fuel and who starts the system all belong in the written plan. Sprinklers improve a building's odds, but no system guarantees a structure will survive, which is why people always leave first.
 
 [IMAGE: SPIEDR sprinkler kit running on the roof and perimeter of a remote lodge building | alt: SPIEDR sprinklers protecting a remote lodge after staff have evacuated | file: sprinkler-protection-remote-lodge-evacuation.jpg]
 
@@ -94,7 +90,7 @@ Good wildfire evacuation planning for a large or remote site comes down to a han
 
 SPIEDR's [wildfire consulting team](https://www.spiedr.com/services/wildfire-consulting/) works with camps, resorts, industrial sites and remote communities across BC on site assessments, fire plans and the structure protection equipment that runs after everyone has left. To talk through a plan for your site, [contact SPIEDR](https://www.spiedr.com/contact-us/) or call 604-812-3473.
 
-## Frequently Asked Questions
+## Frequently Asked Questions: Wildfire Evacuation Planning
 
 **What is the difference between an evacuation alert and an evacuation order in BC?**
 An evacuation alert means be ready to leave on short notice. An evacuation order means you are at risk and must leave the area immediately. For a large or remote site, the alert stage is when most of your plan should already be in motion, because emptying the property usually takes longer than it does for a single household.
@@ -110,57 +106,3 @@ No. PreparedBC warns that staying in an area under an evacuation order puts you 
 
 **How often should a remote site update its wildfire evacuation plan?**
 Review it at least once a year before fire season, alongside the annual drill WorkSafeBC requires. Update it right away whenever roads, buildings, staffing levels, equipment or emergency contacts change.
-
----
-
-## GBP Post
-
-Wildfire evacuation planning looks very different on a large or remote site. A camp at the end of a forestry road, a resort full of guests or a ranch with livestock can take hours to empty, often with one way out and no cell service.
-
-A solid plan sets your own triggers well ahead of official evacuation alerts and orders, maps at least two routes out, keeps a live headcount of every worker, contractor and guest, and uses radios or satellite communication when the towers go down. For employers, WorkSafeBC's OHS Regulation also requires a risk assessment, written evacuation procedures where needed and an emergency drill at least once a year.
-
-The last step before you leave is protecting what stays behind. SPIEDR's structure protection units and sprinkler systems are designed to run without anyone on site, so the crew can leave first. Our new guide walks through each step for BC sites.
-
-CTA button: **Learn more** → [blog URL]
-
-*(Approx. 900 characters. Image: real SPIEDR photo of a sprinkler trailer or SPU deployed at a remote site, at least 400x300 px.)*
-
-## LinkedIn / Facebook Post
-
-If your site has one access road, no cell service and dozens of people on it, a household evacuation checklist won't cut it. Our new guide covers wildfire evacuation planning for camps, resorts, ranches and industrial sites in BC: earlier triggers, backup routes, headcounts, WorkSafeBC duties and protecting the buildings you leave behind. [blog URL]
-
-#WildfireEvacuation #EmergencyPlanning #BCWildfire
-
-## Instagram Post
-
-How long would it take to get everyone off your site with one road out? Our new guide covers wildfire evacuation planning for remote BC operations. Link in bio.
-
-#WildfireEvacuation #BCWildfire #WildfirePreparedness #WetFuelWontBurn
-
----
-
-## Implementation Notes
-
-- **Schema:** FAQPage via the Easy Accordion plugin with schema switched on (Andrew's standing rule). Article schema via Yoast default. HowTo schema isn't recommended here because the steps aren't a single linear procedure. No JSON-LD in this draft.
-- **Publishing:** set author to the client admin account, add categories (wildfire preparedness, Wildfire Management), match the Quick Answer styling to /blog/wildfire-insurance-coverage-commercial-properties/. Set the Yoast focus keyphrase to "wildfire evacuation planning". Masterlist slot is Nov 2026. Search interest in evacuation terms is near zero in fall and peaks July-August, so publishing now gives it time to index before the 2027 season.
-- **Cannibalization check (post sitemap, 2026-10-23):** evacuation is already crowded on spiedr.com. Six live posts overlap:
-  - /blog/what-to-do-in-a-wildfire-evacuation/ (Aug 2025): homeowner/property-owner actions under an alert. Linked in the intro; this draft doesn't repeat its checklist.
-  - /blog/preparing-for-wildfire-evacuation/ (Mar 2022) and /blog/prepare-for-evacuation/ (Aug 2020): household prep, packing and pets. Not linked, to avoid sending commercial readers to homeowner content. **Recommend consolidating these two into /blog/what-to-do-in-a-wildfire-evacuation/ with 301s** (same household intent, three URLs).
-  - /blog/emergency-evacuation-planning-pet-owners/: pets only. No overlap.
-  - /blog/wildfire-emergency-response-plan-business/ (Apr 2024): general business emergency plan with a short evacuation section. This draft goes deeper on evacuation for large and remote sites and links to it as the umbrella plan.
-  - /blog/wildfire-readiness-drills-business/ (Sep 2026): drills, already cites OHS sections 4.13-4.16. This draft keeps testing to one short section and links to it.
-  - Differentiator: this is the only post targeting site-scale evacuation (triggers, egress, headcount, comms, shutdown) for remote and large properties.
-- **Internal links (8 distinct):** /blog/what-to-do-in-a-wildfire-evacuation/, /blog/wildfire-protection-farms-ranches-bc/, /structural-protection-unit/, /sprinkler-trailers/1-km-wetline/, /blog/wildfire-readiness-drills-business/, /blog/wildfire-emergency-response-plan-business/, /services/wildfire-consulting/, /contact-us/. After both posts are live, add a link from this post to the Oct consultant post (for example in the closing section).
-- **External links (3), all opened and checked 2026-10-23:**
-  - BC Wildfire Service, How do evacuation orders and alerts work? (2022-08-08): https://blog.gov.bc.ca/bcwildfire/how-do-evacuation-orders-and-alerts-work/
-  - PreparedBC, Emergency evacuee guidance for the public: https://www2.gov.bc.ca/gov/content/safety/emergency-management/preparedbc/evacuation-recovery/evacuee-guidance (stage definitions, tactical evacuation, warning about staying under an order)
-  - WorkSafeBC, OHS Regulation Part 4: https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-04-general-conditions (s. 4.13 risk assessment and written procedures; s. 4.14 annual drills with records; s. 4.16 instruction)
-  - Three is one over the skill's 1-2 target. Kept because Andrew's rule is that every factual claim links to its exact source page. Open in a new tab with rel="noopener noreferrer". EmergencyInfoBC is named but not linked (it's a live-status site, not a source for a claim). Add a link to https://www.emergencyinfobc.gov.bc.ca/ if Andrew wants it.
-- **Claims left out:** no evacuation timing statistics, insurance figures or "protects X homes" product claims. The fridge-magnet and 60-guest examples are illustrative, not data. The draft says sprinklers improve odds and never promises a building will survive.
-- **Checked but not used:** PreparedBC's advice to keep your fuel tank at least half full appears in a search summary, but it wasn't on the evacuee guidance page itself, so the draft says "vehicles fuelled" without a figure.
-- **Competitors:** none named or linked.
-- **Open questions for Andrew / client:**
-  1. Does SPIEDR help clients write evacuation plans as part of consulting (the consulting page lists "Create Fire Plans & Operating Procedures")? If yes, the CTA can say so directly.
-  2. Confirm the SPU, roof sprinkler and 1 KM WETLINE™ descriptions ("run without anyone on site") match how SPIEDR wants these products positioned. The Aug 2025 post says "most systems are designed to be self-operating once activated."
-  3. Confirm phone 604-812-3473 for the CTA (see the note in the Oct draft about the 1-800 number on the Aug 2025 post).
-- **Keyword data:** Semrush returned "no API units" on 2026-10-23, so no Semrush volumes or PAA (phrase_questions) pull. Volumes above are Google Ads Keyword Planner, Canada, 12-month average. The FAQ is built from Keyword Planner question variants ("what is an evacuation alert", "evacuation alert meaning") and the evacuation-order cluster, not a PAA pull. Rerun phrase_questions when units are available.

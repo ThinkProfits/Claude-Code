@@ -33,3 +33,26 @@ Semrush was not used for this batch. All volumes come from Google Ads Keyword Pl
 ## Drive and masterlist (2026-10-26)
 
 Each post is uploaded as a Google Doc to Vision > Jobs > SEO > Blogs (2026). The doc holds only the title tag, meta, slug and the post itself (H1 through FAQ). The GBP post, social posts and notes are only in the `.md` here. The masterlist rows 88-91 link the docs. If you edit a `.md`, update its Google Doc too, because they don't sync.
+
+# November and December 2026 blog drafts
+
+These were drafted on 2026-11-30 with the `agency-blog-writer` skill. They are the eight approved rows in the BLOG Masterlist (Vision tab, November and December, Topic Approved = TRUE). The unapproved "FRANCIS' TOPICS" rows were not used.
+
+Each post had a first draft, then two full review-and-rewrite passes. What each pass changed is logged in `internal-notes/<slug>-notes.md`, along with the scope line, image note, GBP post, social posts, sources and implementation notes. The client-facing `.md`/`.docx` holds only the title tag, meta, slug, keywords and the post.
+
+| Month | Title | Primary keyword (Keyword Planner CA/mo) | Slug | Status |
+|---|---|---|---|---|
+| Nov | Why Does My Drain Smell Bad? | why does my drain smell (40; sewer smell in bathroom 480) | /why-does-my-drain-smell/ | Draft, needs PM review |
+| Nov | No Hot Water? Here's How to Figure Out What's Going On | no hot water in house (880) | /no-hot-water-in-house/ | Draft, needs PM review |
+| Nov | Warning Signs of a Clogged Pipe (Before It Becomes a Flood) | signs of a clogged pipe (0; clogged pipes 170) | /clogged-pipe-warning-signs/ | Draft, needs PM review |
+| Nov | How to Lower Your Gas Bill This Winter in the Okanagan | how to lower gas bill in winter (10; fortisbc rebates 1,000) | /lower-gas-bill-winter-okanagan/ | Draft, needs PM review. FortisBC rebates were checked on 2026-11-30; check them again at publish |
+| Dec | How Much Does It Cost to Switch to a Tankless Water Heater in Kelowna? | tankless water heater cost (1,600) | /tankless-water-heater-cost-kelowna/ | Draft. Blocked: 6 `[VISION TO CONFIRM]` price placeholders (conflicts with the CLIENT.md section 8 ban) |
+| Dec | Winterizing a Vacant or Seasonal Okanagan Property | winterizing a vacant home (10) | /winterizing-vacant-home-okanagan/ | Draft. Vision needs to confirm its drain-down service and steps |
+| Dec | Keep Your Gas Meter and Appliance Vents Clear This Winter | gas meter covered in snow (90; 880 in Jan) | /gas-meter-covered-in-snow/ | Draft. Publish early December |
+| Dec | Slow Hot Water in the Morning? Here's What's Actually Going On | slow hot water in the morning (0; hot water recirculation pump 590) | /slow-hot-water-morning/ | Draft. Vision needs to confirm it installs recirculation pumps |
+
+Semrush had no API units on 2026-11-30, so there was no PAA pull. The FAQs come from Keyword Planner question variants.
+
+Open rule conflict: Andrew's CLIENT.md feedback (2026-10-30) says no inline image notes and no placeholders, while `memory/client-facing-blog-drafts.md` (2026-11-10) asks for inline `[IMAGE: ...]` notes. These drafts keep the image notes.
+
+Live-site issues found: `/fortisbc-rebate-deadlines-2025/` and `/plumbing-heating-rebates/` are stale. `/smart-ways-to-save-on-air-conditioning-and-heating-costs/` offers a "free evaluation". The emergency plumber page has a stray furnace line. Details are in the notes files.

@@ -1,4 +1,4 @@
-# SPIEDR: 2026 blog drafts (Oct and Nov)
+# SPIEDR: 2026 blog drafts (Oct, Nov and Dec)
 
 Drafted 2026-10-23 with the `agency-blog-writer` skill. These are the two approved masterlist topics (BLOG Masterlist, Spiedr tab, rows 31 and 32) that were sitting at "With SEO Desk". Each has a `.md` source and a `.docx` for review, built with `scripts/md_to_docx.py`.
 
@@ -6,6 +6,7 @@ Drafted 2026-10-23 with the `agency-blog-writer` skill. These are the two approv
 |---|---|---|---|---|
 | Oct 2026 | What to Look for When Hiring a Wildfire Mitigation Consultant | wildfire mitigation consultant (0 reported, Keyword Planner CA; "wildfire consultants" 20/mo, Semrush CA 2026-10-06) | /blog/hiring-wildfire-mitigation-consultant/ | Draft, needs PM review |
 | Nov 2026 | Wildfire Evacuation Planning for Large Properties and Remote Operations | wildfire evacuation planning (0 reported, Keyword Planner CA; close variant "wildfire evacuation plan"; "wildfire evacuation" 170/mo) | /blog/wildfire-evacuation-planning-remote-sites/ | Draft, needs PM review |
+| Dec 2026 | Common Wildfire Mitigation Mistakes Businesses Make Before Fire Season | wildfire mitigation mistakes (0 reported, Keyword Planner CA 2026-11-30; "wildfire mitigation" 40/mo, "firesmart bc" 720/mo) | /blog/wildfire-mitigation-mistakes-businesses/ | Draft (2026-11-30), two review passes done, needs PM review |
 
 Both primaries are low-volume, commercial-fit and AEO targets, which suits SPIEDR's "one good lead beats traffic" goal (CLIENT.md section 9). Secondary keywords with volumes are listed at the top of each draft.
 
@@ -23,3 +24,10 @@ Andrew reviews and approves (no client sign-off for blogs). After approval: auth
 ## Drive and masterlist (2026-10-26)
 
 The October draft is uploaded to Drive as a Google Doc: [October 2026 draft](https://docs.google.com/document/d/1G-9Ut-A-IhLp-zhTX5qajXOxnz3yUP8WNRWByxiCGZo/edit). It sits in the client's usual blog folder. In the BLOG Masterlist, its row now says "Needs PM Review" and links that doc. If you edit the `.md` here, update the Google Doc too, because they don't sync.
+
+## December draft and Nov clean-up (2026-11-30)
+
+- **Dec** draft: [2026-12-wildfire-mitigation-mistakes-businesses.md](2026-12-wildfire-mitigation-mistakes-businesses.md) (+ `.docx`). Internal notes (scope, image note, GBP, Facebook/LinkedIn, implementation notes, review-pass log): [internal-notes/2026-12-wildfire-mitigation-mistakes-businesses-notes.md](internal-notes/2026-12-wildfire-mitigation-mistakes-businesses-notes.md). One client placeholder: whether SPIEDR offers pre-season inspections/test runs.
+- **Nov** draft: internal sections moved out of the client file into [internal-notes/2026-11-wildfire-evacuation-planning-notes.md](internal-notes/2026-11-wildfire-evacuation-planning-notes.md); two review passes applied (log in that file); `.docx` rebuilt. The Google Doc (if one exists) is not updated.
+- The Oct post is live at /blog/what-to-look-for-when-hiring-a-wildfire-mitigation-consultant/ (the slug in the table above 404s). The Oct `.md` still has its scope line and internal sections inline; not touched in this pass.
+- Semrush had no API units on 2026-11-30 either, so still no PAA pull for any of the three posts.

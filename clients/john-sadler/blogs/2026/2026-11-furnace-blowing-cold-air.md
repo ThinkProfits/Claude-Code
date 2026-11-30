@@ -16,11 +16,11 @@
 
 [IMAGE: John Sadler technician checking the burners on a gas furnace in a Surrey home | alt: Technician inspecting a furnace blowing cold air in a Surrey, BC home | file: furnace-blowing-cold-air-surrey.jpg]
 
-The first cold morning of the season arrives, you turn up the heat, and the air coming out of the vents feels cool. A furnace blowing cold air usually means the fan is running but the burners aren't heating, and the reason is often simpler than it sounds. Many causes are settings or airflow problems you can check yourself in about 15 minutes, before booking a service call. This guide covers gas and electric forced-air furnaces in homes across South Surrey, White Rock and Langley. John Sadler Plumbing & Heating has repaired furnaces in the area for 50 years, and these are the same checks our licensed technicians start with.
+The first cold morning of the season arrives, you turn up the heat, and the air coming out of the vents feels cool. A furnace blowing cold air usually means the fan is running but the burners (or, in an electric furnace, the heating elements) aren't heating, and the reason is often simpler than it sounds. Many causes are settings or airflow problems you can check yourself in about 15 minutes, before booking a service call. This guide covers gas and electric forced-air furnaces in homes across South Surrey, White Rock and Langley. John Sadler Plumbing & Heating has repaired furnaces in the area for 50 years, and these are the same checks our licensed technicians start with.
 
 ## Check the Thermostat First
 
-Most cold-air calls start and end at the thermostat, so rule it out before anything else.
+The thermostat is the quickest thing to rule out, so start there.
 
 ### Fan Set to On Instead of Auto
 
@@ -63,7 +63,7 @@ If the thermostat, filter, vents and drain all check out, the problem is usually
 - **A gas supply or gas valve problem:** if other gas appliances in the home aren't working either, the issue may be the gas supply. If they are working, the furnace's gas valve or control board may have failed, which a technician can test.
 - **A control board lockout:** after several failed attempts to light, many furnaces lock out for a period of time. A flashing light behind the furnace's viewing window often shows a fault code that helps a technician find the cause quickly.
 
-Don't open the burner compartment or adjust gas parts yourself. If you smell gas, leave your home right away, leaving the door open behind you, and once outside call the FortisBC emergency line at [1-800-663-9911](https://www.fortisbc.com/safety-outages/energy-safety/natural-gas-safety/gas-leaks-and-odour) or 911. If your carbon monoxide alarm sounds, get everyone outside and call 911.
+Don't open the burner compartment or adjust gas parts yourself. If you smell gas, don't use light switches or your phone inside. Leave your home right away, leaving the door open behind you, and once outside call the FortisBC emergency line at [1-800-663-9911](https://www.fortisbc.com/safety-outages/energy-safety/natural-gas-safety/gas-leaks-and-odour) or 911. If your carbon monoxide alarm sounds, get everyone outside and call 911.
 
 ## Cold Air From Some Vents but Not Others
 
@@ -73,7 +73,7 @@ Leaky or disconnected ducts in an attic, crawl space or garage can lose a lot of
 
 ## Do You Have a Heat Pump as Well?
 
-Many homes in Surrey and Langley now pair a heat pump with a gas furnace, and the air from a heat pump feels cooler than air from a furnace.
+If your home pairs a heat pump with a gas furnace, keep in mind that the air from a heat pump feels cooler than air from a furnace.
 
 A heat pump delivers warm air at a lower temperature than a gas furnace, so the air at the vent can feel lukewarm even when it's heating properly. In cold, damp weather, the heat pump also runs a defrost cycle to clear frost off the outdoor unit, and the air inside may briefly feel cool while it does. In a dual fuel system, the furnace should take over when it gets colder outside. If the air stays cool for long periods, or the outdoor unit is covered in ice, our [heat pump repair](https://www.johnsadler.ca/services/heating-cooling/heat-pumps/) team can check the settings and the switchover.
 

@@ -74,3 +74,21 @@ Furnace blowing cold air? Check the fan setting, the filter and the vent pipes o
   - whether they want the "turn it off at the power switch and back on once" reset advice in the FAQ
 - **Phone link:** The Google Doc conversion dropped the `tel:+16045314355` link on (604) 531-4355 in the CTA. Make it a clickable `tel:` link at implementation so CallRail can swap it.
 - **Review:** Run the blog-review-prompt in a fresh chat before sending to the editor.
+
+## Review passes 1 and 2 (2026-11-30), conservative, errors only
+
+**The Google Doc is the working copy.** These edits were made to the repo `.md` (and the `.docx` was rebuilt) only. A human needs to mirror them into the Google Doc before review continues.
+
+Pass 1 changes:
+- Thermostat H2 lead: "Most cold-air calls start and end at the thermostat, so rule it out before anything else." became "The thermostat is the quickest thing to rule out, so start there." (The original implied call data we don't have.)
+- Intro: "the fan is running but the burners aren't heating" became "the fan is running but the burners (or, in an electric furnace, the heating elements) aren't heating" (the post says it covers electric furnaces, which have no burners).
+- Gas-smell paragraph: added "don't use light switches or your phone inside." before "Leave your home right away...", to match FortisBC's gas leak steps (re-verified 2026-11-30).
+
+Pass 2 changes:
+- Heat pump H2 lead: "Many homes in Surrey and Langley now pair a heat pump with a gas furnace, and the air from a heat pump feels cooler than air from a furnace." became "If your home pairs a heat pump with a gas furnace, keep in mind that the air from a heat pump feels cooler than air from a furnace." (Unverified local-prevalence claim.)
+
+Re-verified, no change needed: NRCan filter guidance link and wording; FortisBC gas leak link and 1-800-663-9911; all 7 internal links return 200; title 59, meta 155, 0 em/en dashes, 8 H2s, 3 images, ~1,800 words.
+
+Added to "Colin to confirm": the intro line "these are the same checks our licensed technicians start with" (a client-process claim).
+
+Cross-post note: Dec #2 (furnace smells like burning) uses the same FortisBC gas-leak wording. Once both are live, link this post's filter section and that post's dusty-smell section to each other.

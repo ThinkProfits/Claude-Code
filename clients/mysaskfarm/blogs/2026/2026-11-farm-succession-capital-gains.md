@@ -2,7 +2,7 @@
 
 **Title tag:** Farm Succession & Capital Gains in Saskatchewan | MySaskFarm (60 characters)
 
-**Meta description:** Selling or inheriting Saskatchewan farmland? Learn how capital gains, qualified farm property and the lifetime exemption work before you list. Not tax advice. (157 characters)
+**Meta description:** Selling or inheriting Saskatchewan farmland? Learn how capital gains, qualified farm property and the lifetime exemption work before you list. Not tax advice. (158 characters)
 
 **URL slug:** /farm-succession-capital-gains-saskatchewan/
 
@@ -30,7 +30,7 @@ A capital gain is the difference between what you sell the land for and what it 
 
 Your starting point is the land's adjusted cost base (ACB), which is generally what you paid plus certain costs of buying and improving it. Subtract that and your selling costs (such as commission and legal fees) from the sale price, and what's left is your capital gain. For 2025, CRA says your taxable capital gain is generally one-half of your capital gain, and that taxable portion is added to your income for the year. A proposed increase to that rate was cancelled in 2025, so the one-half rate still applies.
 
-For land held for decades, the gain can be large. Statistics Canada's average value of Saskatchewan farmland and buildings rose from $1,798 per acre in 2021 to $2,943 in 2025 (see [how much an acre of farmland is worth in Saskatchewan](https://mysaskfarm.com/acre-farmland-worth-saskatchewan/)), so finding your original cost records early matters.
+For land held for decades, the gain can be large. Statistics Canada's average value of Saskatchewan farmland and buildings rose from $1,798 per acre in 2021 to $2,943 in 2025 (see [how much an acre of farmland is worth in Saskatchewan](https://mysaskfarm.com/blog/how-much-farmland-acre/)), so finding your original cost records early matters.
 
 ## What Counts as Qualified Farm Property
 
@@ -50,7 +50,7 @@ Rented land is the tricky part for many Saskatchewan owners. If you've rented yo
 
 If your land qualifies, the lifetime capital gains exemption (LCGE) can shelter a large part of the gain.
 
-According to CRA, the LCGE for qualified farm or fishing property is $1,250,000 for 2025, which works out to a maximum capital gains deduction of $625,000 (one-half of the exemption). CRA says the limit is indexed to inflation again starting in 2026. [PM TO VERIFY BEFORE PUBLISH: the 2026 indexed LCGE amount on canada.ca (Line 25400 / Form T657). Federal material from Agriculture and Agri-Food Canada cites $1.275 million for 2026, but CRA's own pages checked on 2026-10-23 still list 2025 figures only. If CRA has published the 2026 figure, add it here.]
+According to CRA, under proposed changes, the LCGE for qualified farm or fishing property is $1,250,000 for 2025, which works out to a maximum capital gains deduction of $625,000 (one-half of the exemption). CRA says the limit is indexed to inflation again starting in 2026. [PM TO VERIFY BEFORE PUBLISH: the 2026 indexed LCGE amount on canada.ca (Line 25400 / Form T657). Federal material from Agriculture and Agri-Food Canada cites $1.275 million for 2026, but CRA's own pages checked on 2026-10-23 still list 2025 figures only. If CRA has published the 2026 figure, add it here.]
 
 The exemption is a lifetime limit for each individual, so how the land is owned (one name, jointly with a spouse, or through a family farm corporation or partnership) matters. How it interacts with past claims, other income and minimum tax is a job for your accountant.
 
@@ -66,7 +66,7 @@ This matters later: when the heir sells, their gain is measured from the transfe
 
 You don't have to wait for an estate to pass land to the next generation on a tax-deferred basis.
 
-CRA's rules let a parent transfer qualifying Canadian farmland to a child (a definition that includes grandchildren and great-grandchildren in some cases) who was a Canadian resident just before the transfer. The transfer can be made at any amount between the land's adjusted cost base and its fair market value, which lets families choose how much gain to trigger now. A parent who still has room in their lifetime exemption might choose to use part of it on the transfer, while another family might defer the whole gain until the child sells.
+CRA's rules let a parent transfer qualifying Canadian farmland to a child (CRA's definition also includes grandchildren, great-grandchildren and a child's spouse or common-law partner) who was a Canadian resident just before the transfer. The transfer can be made at any amount between the land's adjusted cost base and its fair market value, which lets families choose how much gain to trigger now. A parent who still has room in their lifetime exemption might choose to use part of it on the transfer, while another family might defer the whole gain until the child sells.
 
 If a buyer, including a family member, pays you over several years, a capital gains reserve may let you spread the gain over those years, within limits CRA sets. Each choice has trade-offs for parent and child, so plan well before any land changes hands.
 
@@ -78,7 +78,7 @@ Farm succession planning covers more than tax: who will farm, how non-farming ch
 
 [GRANT TO CONFIRM: two or three situations he sees most often in his conversations with retiring owners and heirs (anonymized), in his words. For example: a family that sold before checking QFFP status; siblings who disagreed on selling inherited quarters; an owner who started planning early and had more options. This is what the masterlist angle calls "I've helped families navigate this, here's what I see come up most", and it's what makes this post different from generic tax content.]
 
-Selling to a neighbour, transferring to a child and selling only part of the land all lead to different tax results. If you're weighing whether to split the farm, our guide to [selling farmland as a unit or in pieces](https://mysaskfarm.com/sell-farmland-unit-or-pieces/) covers the market side of that decision, and our post on the [emotional side of selling your farmland](https://mysaskfarm.com/feeling-the-weight-of-selling-your-farmland-lets-navigate-it-together/) speaks to the family side.
+Selling to a neighbour, transferring to a child and selling only part of the land all lead to different tax results. If you're weighing whether to split the farm, our guide to [selling farmland as a unit or in pieces](https://mysaskfarm.com/blog/should-you-sell-your-saskatchewan-farmland-as-a-unit-or-in-pieces/) covers the market side of that decision, and our post on the [emotional side of selling your farmland](https://mysaskfarm.com/blog/feeling-the-weight-of-selling-your-farmland-lets-navigate-it-together/) speaks to the family side.
 
 ## What to Do Before You List Your Farmland
 
@@ -88,7 +88,7 @@ A little preparation before you list can protect options you can't get back afte
 2. **Ask your accountant about QFFP and the LCGE.** Bring your land details and history of how the land has been farmed or rented. Your accountant can tell you whether the land is likely to qualify and how much exemption room you have left.
 3. **Talk to a lawyer about succession and your will.** If family members are involved, a lawyer can make sure transfers, wills and any agreements line up with the tax plan. It's much easier to sort this out before an offer arrives.
 4. **Get a current read on market value.** Your accountant and lawyer will need a realistic fair market value to plan around. Grant can provide a market evaluation of your land, and a formal appraisal may be needed for some transfers.
-5. **Choose your timing.** Closing in December versus January can move a gain into a different tax year. Saskatchewan's busiest farmland market runs from November to March, as we explain in our guide to the [best time to sell farmland in Saskatchewan](https://mysaskfarm.com/best-time-sell-farmland-saskatchewan/).
+5. **Choose your timing.** Closing in December versus January can move a gain into a different tax year. Saskatchewan's busiest farmland market runs from November to March, as we explain in our guide to the [best time to sell farmland in Saskatchewan](https://mysaskfarm.com/blog/best-time-sell-farmland-saskatchewan/).
 
 ## Plan Early, Then Sell With Confidence
 
@@ -110,7 +110,7 @@ Qualified farm or fishing property (QFFP) is CRA's term for farm property that c
 
 ### How much is the lifetime capital gains exemption for farmland?
 
-CRA lists the lifetime capital gains exemption for qualified farm or fishing property at $1,250,000 for 2025, which is a maximum deduction of $625,000. The limit is indexed to inflation starting in 2026. It is a per-person lifetime limit, so past claims reduce what's left.
+CRA lists the lifetime capital gains exemption for qualified farm or fishing property at $1,250,000 for 2025 (under proposed changes), which is a maximum deduction of $625,000. The limit is indexed to inflation starting in 2026. It is a per-person lifetime limit, so past claims reduce what's left.
 
 ### Can I sell my farmland to my children for less than it's worth?
 
