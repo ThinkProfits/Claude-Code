@@ -4,7 +4,7 @@ description: Francis's Grok Bot team ("The Man" plus GBP Manager, Citations Buil
 metadata:
   node_type: memory
   type: reference
-  modified: 2026-11-26
+  modified: 2026-12-02
 ---
 
 Francis runs Grok Bot. He calls its manager **"The Man"**, and The Man manages these bots:
@@ -34,3 +34,5 @@ The team is organised by job, not one bot per tool: Citations Builder also cover
 **Current Grok work (2026-11-26):** Francis said "go" at 05:03 PHT for the ThinkProfits-own website drafts only (see [ThinkProfits site drafts by Grok](thinkprofits-site-drafts-grok.md)); other clients' tasks stay on hold. The Man accepted every correction in `E:\GrokBot\handoffs\_early-2026-11\CLAUDE-REVIEW.md` (client industries come from each CARD.md).
 
 **Why:** Grok's first reports (2026-11-24/25) got client industries and dates wrong. Check facts in its notes before merging them, and the newer dated fact from Francis wins.
+
+**Outage and token limit:** Grok Bot usage ran out on 2026-11-27/28 and every routine failed. At the 11-27 scrum the team asked to cut Grok Bot token use and cross-bot chatter (TT-242). Don't assume a scheduled Grok routine ran; check. Latest status: [Grok status 2026-12-01](grok-status-2026-12-01.md).

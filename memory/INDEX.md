@@ -17,6 +17,7 @@ Durable facts and team rules, shared by everyone who uses this repo. One fact pe
 - [Lovable build manager role](lovable-build-manager-role.md): Claude owns briefs, design calls and QA for Lovable page builds; verify, don't relay
 - [From The Man (Grok Bot) inbox](from-the-man/README.md): notes from Francis's Grok Bot manager; at task start merge any new files into memory, then move them to `from-the-man/merged/`
 - [Grok Bot team](grok-bot-team.md): The Man and its bots (incl. Analytics & Search Data, SEO & AI Briefing, Task Tracker), publishing chain, 06:00 PHT daily digest, golden rule ThinkProfits-only, Claude briefs in E:\GrokBot\tasks\open, all-clients takeover is a later plan
+- [Grok status 2026-12-01](grok-status-2026-12-01.md): digest merge for 11-26 to 12-01: outage, open approvals (own GBP posts not live, client drafts need reactions), Vision, Geraldine, Adaptive, MySaskFarm 404s; Claude-checked items marked
 - [ThinkProfits site drafts by Grok](thinkprofits-site-drafts-grok.md): TP-3 blog refresh, TP-12, TP-15 approved but held; TP-9 waits on Shawn/Andrew; live-site rule breaks left for now
 - [ThinkProfits own GBP](thinkprofits-own-gbp.md): GBP Manager posts direct Mon/Wed/Fri, 24 posts approved 2026-11-25, 50 unpriced services, wording rules
 - [GBP brain/body split](gbp-brain-body-split.md): Claude researches and writes, Codex executes via handoff files in `gbp-handoffs/`
@@ -31,7 +32,7 @@ Durable facts and team rules, shared by everyone who uses this repo. One fact pe
 - [Logins handling](logins-handling.md): francis@ logins for Clearset only, never touch logins_inventory.json, vault only
 - [Monthly report replies](monthly-report-reply-standard.md): reply to every monthly report thread with short Done / Next bullets, never just "I'm on it" (Andrew, 2026-11-17)
 - [Blog topic cannibalization check](blog-topic-cannibalization-check.md): check existing content before pitching topics
-- [Blog fact-check standard](blog-fact-check-standard.md): source and verify every fact, link and client claim; match the tone the client already approved (Andrew, Oct 2026)
+- [Blog fact-check standard](blog-fact-check-standard.md): source every fact against the exact passage, verify links and client claims, FAQ schema on everything, "published" must be live; match approved tone (Andrew, Oct-Dec 2026)
 - [Client-facing blog drafts](client-facing-blog-drafts.md): draft + Google Doc hold only title/meta/slug/keywords + post; scope, image note, GBP/social, implementation notes go in internal-notes/.
 - [People Also Ask research](paa-research-standard.md): always pull PAA questions into research and FAQs
 - [Page-update doc format](page-update-doc-format.md): Current | Replacement side-by-side layout

@@ -238,6 +238,17 @@ Full detail is in [keywords.md](keywords.md) (2026-10-06).
 - Clean output: no stray markup or blockquote indents left in the doc.
 - Car Stuck in Snow was the strongest of the four; use it as the model for tone and structure.
 
+**Andrew's edits to the November 2026 blog (The Coquihalla in Winter)** (Slack, 2026-12-01; sent for client approval). Overall good. What he fixed:
+- **H1 leads with the primary keyword**; repeated uses of the keyword trimmed so it reads naturally.
+- **Sources added** for the Snowshed Protocol trigger, Box Canyon details, the left-lane restriction (and its extension to the Larson and Inks Lake hills), recent summit snowfall and a recent closure.
+- **Unverifiable claims removed:** the "As the Province puts it" quote (no source found). "Tightened in recent years" now points to the winter tire post for current fines.
+- **Internal links:** added the winter tire and breakdown posts; removed the long-haul and homepage links.
+- **Formatting:** dense paragraphs broken into lists; no plain-text URLs in FAQs.
+
+**Publishing and GBP** (Andrew, 2026-12-01)
+- **"Published" must mean live.** Motorcycle towing, highway breakdown safety and winter tire/chain law were marked Published in the Blog Masterlist with a WordPress *preview* link, but were never published. Andrew published them and submitted them to GSC. After every publish, open the public URL logged-out and confirm it loads before marking it Published, and log the real permalink, never a `?p=…&preview=true` link.
+- **They have two GBPs (Hope and Golden). Post to both where applicable.** The three posts above still need GBP posts.
+
 **Ideas that no longer apply** (don't revive without asking Andrew)
 - **Impound lot info page** (Andrew, 2024-12-17): dropped. They don't run impound or storage (2026-07-10).
 - **"Don't write more blogs until the client replies"** (2026-07-10): replaced on 2026-08-19 by "keep writing the July and August drafts".
@@ -345,8 +356,14 @@ Full detail is in [keywords.md](keywords.md) (2026-10-06).
 
 ## 12. Open items
 
+**Waiting on us (Andrew, 2026-12-01)**
+- [ ] GBP posts for /blog/motorcycle-towing/, /blog/highway-breakdown-safety-bc/ and /blog/bc-winter-tire-chain-law/ on **both** GBPs (Hope and Golden). The Golden profile is not in the automation pipeline yet.
+- [ ] Fix the publish process (ours or Claude's) so a row is only marked Published once the public URL works.
+- [ ] November blog (Coquihalla in Winter): waiting on client approval (sent 2026-12-01).
+
 **Waiting on the client**
-- [ ] Approve the May/June blogs (With Client since June) and the Jul–Dec topics.
+- [x] Approve the outstanding blogs: the client's new blog reviewer approved all four sent 2026-10-30 (only edit: mention Langley and Surrey in the motorcycle towing post). Andrew, 2026-10-31.
+- [ ] Approve the remaining Dec 2026+ topics.
 - [ ] Answer the Wiki intake (short version first), especially the six contradictions.
 - [ ] Confirm the current Hope address (the Flood Hope Rd property was reportedly sold in 2024).
 - [ ] Confirm the operating locations list, legal entity name, and whether mobile tire repair / storage are offered.

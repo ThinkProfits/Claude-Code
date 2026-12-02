@@ -4,7 +4,7 @@ description: ThinkProfits' own Google Business Profile — 3 posts/week posted d
 metadata:
   node_type: memory
   type: project
-  modified: 2026-11-26
+  modified: 2026-12-02
 ---
 
 **Posting:**
@@ -27,3 +27,5 @@ metadata:
 **Review replies:** written by the team by hand, never by the bots (see [review-replies-manual](review-replies-manual.md)).
 
 Source: The Man's note `from-the-man/merged/2026-11-25_1655_initial-snapshot.md`. See also [GBP brain/body split](gbp-brain-body-split.md) and [Grok Bot team](grok-bot-team.md).
+
+**Status (The Man, 2026-12-01 06:00 PHT):** posts P1 to P4 (11-27 to 11-30) are **not live**. GBP Manager would not publish because the 11-25 approval was given in The Man's chat. Francis was sent the exact approval sentence on 11-30 at 22:33 to paste into GBP Manager's chat. Once that is done, GBP Manager posts P4 first and checks with Francis before catching up P1 to P3. Source: `from-the-man/merged/2026-12-01_0600_daily-digest.md`. Not checked against the live profile.

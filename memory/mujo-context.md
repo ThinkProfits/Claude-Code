@@ -47,3 +47,5 @@ Easy MCP AI 2.1.0 on mujo.com. MCP server `wp-mujo` (user scope, HTTP, Bearer ke
 - Trustindex plugin is listed as "Widgets for Google Reviews".
 
 Related: [[spiedr-context]]
+
+**Approval rule (2026-11-26 review, per The Man):** H1, H2, FAQ and paragraph changes go past Brittni before Francis makes them. Schema changes don't need her approval first. This narrows the "all content changes" rule in `clients/mujo/CLIENT.md`. Source: `from-the-man/merged/2026-11-29_0600_daily-digest.md`.

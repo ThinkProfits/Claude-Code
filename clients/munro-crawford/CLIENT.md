@@ -206,6 +206,15 @@ Full detail is in [keywords.md](keywords.md) (2026-10-06).
 - **Formal register.** No contractions ("do not", not "don't"). No casual asides or chatty transitions ("Here's the thing", "Practically speaking"). Second person ("you", "your") is fine for explaining what applies to the reader.
 - **Self-check every sentence before submitting:** Would a lawyer say this in a client letter? Is it literally accurate? Does it contain an expression that only works figuratively? If any answer fails, rewrite.
 
+**FAQ schema on every post and page** (Andrew, 2026-12-01). Every Munro blog since the May 2026 separation-agreement post shipped **without FAQ schema**, with inconsistent FAQ styling. Easy Accordion (schema on) is the default. Pasting styled accordion HTML plus hand-coded `FAQPage` JSON-LD is also acceptable, but only if every later edit to a question or answer updates the JSON-LD too (the plugin exists so nobody has to remember that). This rule applies to all clients.
+
+**Andrew's edits to the November 2026 blog** (Slack, 2026-12-01; sent to the client for approval). Largely good. What he fixed:
+- **Legal accuracy:** corrected details against the current BC Acts: section 7 and 9 powers, capacity tests, monitor rules, who can act as attorney, substitute decision maker rules. Check each legal detail against the Act itself.
+- **Unverified claims:** narrowed the Nidus registry and firm-history claims to what can be verified. Bolded the house and hospital visits line until the firm confirms it (bold = flag for client confirmation).
+- **Links:** removed a duplicate internal link; added first-mention links to every statute and organisation; moved the Incapacity Planning link so the post doesn't compete with that page.
+- **SEO/AEO:** keyword-rich headings; four FAQs added, two on capacity.
+- **Format and tone:** replaced the table with bullets, rewrote the Key Differences intro, removed keyword stuffing and informal wording.
+
 **Topics to avoid:** co-op law; non-BC law (except Canada-wide tax context); family-law advice beyond estate impact.
 
 **Photos:** use real images from the site. The 2200×597 firm banner crops badly on GBP; prefer each page's own featured image (GBP handoffs, Sept 2026).
@@ -273,7 +282,7 @@ Full detail is in [keywords.md](keywords.md) (2026-10-06).
 ## 12. Open items
 
 **Waiting on the client**
-- [ ] Approval of the blogs sent 2026-09-17 (Notary vs Lawyer for Your Will in BC; BC Property Transfer Tax Exemptions).
+- [x] Approval of the Aug/Sept/Oct 2026 blogs (incl. Notary vs Lawyer for Your Will in BC; BC Property Transfer Tax Exemptions). Approved 2026-10-31.
 - [ ] Approval of the topic list sent 2026-08-18.
 - [ ] Confirm whether family law / divorce and personal injury are still offered.
 - [ ] Confirm UBC targeting and the location-page idea (Kerrisdale, Kitsilano, Richmond).
@@ -286,6 +295,17 @@ Full detail is in [keywords.md](keywords.md) (2026-10-06).
 - [ ] De-duplicate the two LegalService blocks on the homepage.
 - [ ] Check the http → https redirect.
 - [ ] Finish the co-op law sweep (blogs, schema, GBP services). Find the redirected URL and confirm the 301.
+
+**Waiting on us (Andrew, 2026-12-01)**
+- [ ] **Add proper FAQ schema to every blog from /blog/avoiding-probate-bc/ onward**, and check the service pages too. Standardise the FAQ styling while there. Resubmit changed URLs to GSC. **Audited 2026-12-01:** `reports/faq-schema-audit-2026-12-01.md`. Findings:
+  - 6 blogs need fixing: 3 July posts with broken hand-coded schema, 3 November posts with no schema.
+  - 4 service pages need FAQ schema.
+  - Root cause: hand-coded JSON-LD in page content loses every `[ ]` array on output, which makes the JSON invalid. Never hand-code it in content again.
+  - The same breakage hits about 20 more pages, likely including the Person schema on /our-team/.
+  - Needs wp-admin; there is no Munro WP MCP.
+- [ ] Publish the Aug/Sept/Oct 2026 blogs and post them on GBP (approved 2026-10-31). *Confirm done.*
+- [ ] November blog: waiting on client approval (sent 2026-12-01). Confirm the house/hospital visits claim with the firm.
+- [ ] Watch for wrong or templated contact info on client sites. Andrew found and fixed it on the Munro homepage (2026-07-25).
 
 **Blog backlog**
 - [ ] May–July 2026 blogs were stuck "Ready To Publish" (2026-07-27). *Confirm they're live.*

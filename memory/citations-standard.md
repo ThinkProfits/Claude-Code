@@ -4,7 +4,7 @@ description: Citation-building rules — free sites only, Canada first, skip VPN
 metadata:
   node_type: memory
   type: feedback
-  modified: 2026-11-26
+  modified: 2026-12-02
 ---
 
 **Which sites:**
@@ -31,3 +31,5 @@ metadata:
 Source: The Man's notes `from-the-man/merged/2026-11-25_1655_initial-snapshot.md`, `…_1656_citations-no-vpn-sites.md`, `…_1807_captcha-rule.md`.
 
 **Status (The Man, 2026-11-26):** ThinkProfits no-VPN wave 1 submitted with exact NAP, pending each site's review. QA live-checks are planned for 28-30 Nov.
+
+**Status (The Man, 2026-11-29):** the MVP fax re-check (TT-140, due 11-28) is overdue. Web 2.0: Francis said on 11-26 "Start with Blogger only"; no "Google Partner" claims until Andrew confirms. Source: `from-the-man/merged/2026-11-29_0600_daily-digest.md`.

@@ -24,6 +24,7 @@ updated: 2026-11-19
 | Keywords, GSC highlights, keyword rules | [keywords.md](keywords.md) |
 | GBP handoffs (key `munro_crawford`) | `gbp-handoffs/week-of-*/gbp-handoff__munro_crawford__*` |
 | Semrush | project 3545954 |
+| WordPress (munrocrawford.ca) | `wp-munro-crawford` MCP (Easy MCP AI, user scope, added 2026-12-02). Token in `API.txt` here (gitignored, local only). One MCP session per site at a time. |
 | Slack | #munrocrawford · GBP approvals: #gbp-post-approvals |
 
 **Before any task, read CLIENT.md sections 8 (content guidelines) and 11 (working rules).** This card only gives status and pointers. It deliberately repeats no rules.

@@ -195,6 +195,13 @@ Full detail is in [keywords.md](keywords.md) (2026-10-06).
 - **FAQ schema on every post with FAQs**, using the Easy Accordion plugin with schema switched on (2026-02-03). Older posts still need it backfilled.
 - Add internal links to services and related blogs; Andrew's edits usually add them.
 - Images: Andrew asked where images come from (2025-12-13). Use the client's own media library; GBP images must be at least 400x300 (`sprinkler-tower.jpg` is 384x336 and fails).
+- **GBP post for each blog should be long, up to ~1,500 characters**, not two sentences (2026-02-03; same applies to Vision and other clients).
+- After publishing a blog, also post it on GBP (Andrew did this himself for November 2026).
+
+**Andrew's review of the Nov/Dec 2026 posts** (Slack, 2026-12-01). Both approved; November published (and on GBP), December tagged approved for publishing in a couple of weeks.
+- *Wildfire Evacuation Planning for Large Properties and Remote Operations*: secondary keywords "evacuation alert bc" / "evacuation order" cannibalised /blog/what-to-do-in-a-wildfire-evacuation/, so they became supporting terms and the alert/order H2 and FAQ were reframed around what a large site should do. EmergencyInfoBC alone isn't enough: it points people to the local authority's or First Nation's own channels, so name those. Added BC context: BCWS can recommend resource road closures (forestry service roads), plus DriveBC and the BC Wildfire Dashboard. Added "potential impacts to infrastructure" to BCWS decision factors, WorkSafeBC 4.13(3)(f) and 4.21, and a PreparedBC stat on late evacuation / staying to defend property. H2 "Plan for Losing One" became "Plan for a Blocked Road". Added 5 internal links (resort, campground, early detection, roof sprinklers, training) and a "what should a plan include" FAQ.
+- *Common Wildfire Mitigation Mistakes Businesses Make Before Fire Season*: **factual error**: a one-hour fire watch is only required after **three consecutive days at Class III or higher**, not at Class III; the vague "restrictions tighten" line was replaced with the actual Class IV and V rules. "No woody debris or mulch" belongs to the FireSmart **Intermediate Zone (1.5–10 m)**, not the Immediate Zone. High-risk activity rules apply only **on or within 300 m of forest or grassland and not when snow-covered**. Grass mowing and right-of-way clearing count as high-risk activities. "Cedar or juniper hedges" was cut because the source names no species. "firesmart bc", "firesmart", "defensible space", "wildfire risk assessment" and "wildfire sprinkler system" moved to supporting terms (navigational for FireSmart, or owned by other SPIEDR pages). Added links to the landscaping post, industry trailer page and the evacuation post, plus a high-risk activities FAQ.
+- **Reminders for future drafts:** check every cited claim against what the source page actually says, not just that the link loads (both posts attributed details to the wrong part of a source). Check the sitemap for existing posts on the same secondary keywords before choosing them. Try to resolve `[SPIEDR TO CONFIRM]` items against the live site first.
 
 **Voice:** expert, practical, calm. Wildfire is serious; no hype, no fear-mongering. Canadian English.
 
@@ -207,6 +214,10 @@ Full detail is in [keywords.md](keywords.md) (2026-10-06).
 2. Check other pages/blogs missing from the sitemap and resubmit to GSC (2026-09-16).
 3. The June 2026 "significant drop in GSC YoY" investigation (2026-06-16): Francis acknowledged the report on 07-23 but no cause/fix write-up was found.
 4. Backfill FAQ schema on older blogs (2026-02-03).
+5. **New 6-month blog topic list** (2026-12-01): December 2026 is the last planned topic. Past hint: big YoY click drops on sprinkler-system terms (roof sprinkler system, wildfire protection systems, portable / forest fire / wildfire sprinkler system) are a source of ideas (2025-12-13).
+6. **Investigate the big increase in "not indexed" pages** in GSC and say whether it matters (2026-10-28). Francis got stopped by a login prompt that day; no write-up found.
+
+**Site infrastructure (Andrew, 2026-10-23):** he built a staging site on their host, moved SPIEDR to a much newer PHP version and updated the plugins (this also closed the PHP vulnerability flagged 2026-10-22). The theme is still old, so WPBakery can't be updated. He also fixed the contact forms, which had been broken by reCAPTCHA for at least a month.
 
 **Q4 roadmap phases** (see [spiedr-fix-roadmap-2026-q4.md](spiedr-fix-roadmap-2026-q4.md))
 - Phase 1 internal links (due before 1 Oct) and Phase 2A keyword refresh (due before the 6 Oct report): **no evidence either shipped.** *Confirm.*
@@ -297,7 +308,7 @@ Full detail is in [keywords.md](keywords.md) (2026-10-06).
 
 **Blog backlog** (planning run 2026-09-25)
 - [ ] Oct–Dec 2026 rows (r31–33) are approved but lack angles and secondary keywords (secondaries sit in backlog r69–71).
-- [ ] Nothing planned from Jan 2027. Proposed: structural fire protection for commercial sites (Jan), roof sprinkler systems for commercial properties (Feb), choosing a portable fire pump (Mar).
+- [ ] Nothing planned from Jan 2027; **Andrew asked for a 6-month topic list on 2026-12-01.** Proposed earlier: structural fire protection for commercial sites (Jan), roof sprinkler systems for commercial properties (Feb), choosing a portable fire pump (Mar).
 - [ ] Aug and Sept 2026 rows say "Published" with no URL. Add the links.
 
 **Waiting on the client / account**
