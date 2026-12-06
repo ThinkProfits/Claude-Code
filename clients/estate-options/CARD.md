@@ -14,7 +14,7 @@ updated: 2026-11-04
 
 **Blocked on:** Geraldine: confirm the mediator year (she wrote "since 2018", our copy says QMed 2019). Forms are front-end only (no backend yet).
 
-**Last activity:** 2026-11-03: Andrew forwarded her feedback and the outdated brochures and business card.
+**Last activity:** 2026-12-04: Blog launched via Lovable (commit `17cff4a8`, deployed). First post live at https://www.estateoptions.ca/blog/power-of-attorney-before-surgery. 4 categories defined; only categories with posts get a page and sitemap entry. Posts are one file each in `src/content/blog/posts/`. Brief: [lovable-blog-build-brief-2026-12-04.md](lovable-blog-build-brief-2026-12-04.md). Earlier, 2026-11-03: Andrew forwarded her feedback and the outdated brochures and business card.
 
 ## Where things live
 
