@@ -65,5 +65,6 @@ Work openly. Reusable prompts, templates and skills go in this repo (or shared D
 - `agency-blog-writer`: client blogs with brand-safe guardrails (blog + GBP post + social posts)
 - `gbp-topic-finder` → `gbp-post-writer`: choose, then write, GBP posts
 - `blog-make-handoff`: prep an approved Google Doc for the Make.com → WordPress pipeline
+- `monthly-report-replies`: reply to each client's monthly report review thread in Slack (Done / Next bullets, SEO only, Francis approves each post)
 - `seo-content-writer`, `geo-content-optimizer`: general SEO content and AI-citation optimization
 - `make-scenario-building`, `make-module-configuring`, `make-mcp-reference`, `make-api-shell-connection-workflow`: building Make.com scenarios

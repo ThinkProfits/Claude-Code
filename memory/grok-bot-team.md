@@ -4,7 +4,7 @@ description: Francis's Grok Bot team ("The Man" plus GBP Manager, Citations Buil
 metadata:
   node_type: memory
   type: reference
-  modified: 2026-12-02
+  modified: 2026-12-09
 ---
 
 Francis runs Grok Bot. He calls its manager **"The Man"**, and The Man manages these bots:
@@ -14,14 +14,22 @@ Francis runs Grok Bot. He calls its manager **"The Man"**, and The Man manages t
 - Local SEO Strategist (content and strategy)
 - Analytics & Search Data (added 2026-11-26): the bot for GSC, GA4 and Semrush data (traffic and ranking drops, indexing, URL Inspection, report numbers). Read-only by default; requests indexing only once approved, through the normal chain. Briefs about GSC or GA4 can name `Bot: Analytics & Search Data`.
 - SEO & AI Briefing (added 2026-11-26): sends Francis a daily SEO, Google-update and AI-tools briefing at about 14:00 PHT.
-- Task Tracker (added 2026-11-26): read-only. Keeps one deduplicated backlog from `E:\GrokBot\` (tasks, BACKLOG.md, briefings, handoffs), this `from-the-man/` folder, Slack, Gmail and meeting notes. Sweeps at 17:00, 23:00 and 05:00 PHT and reports changes to The Man, who updates the Task Dashboard. It never writes to `E:\GrokBot`.
+- Task Tracker (added 2026-11-26): read-only. Keeps one deduplicated backlog from `E:\GrokBot\` (tasks, BACKLOG.md, briefings, handoffs), this `from-the-man/` folder, Slack, Gmail and meeting notes. Sweeps at 05:00 and 17:00 PHT only (since 2026-12-02), archives finished items and reports changes to The Man, who updates the Task Dashboard. It never writes to `E:\GrokBot`.
 - the shared Sales Contract Bot
+- Shared Desk bots from Shawn (since 2026-12-03; see [Project Ops setup](project-ops-setup.md)). Reachable from The Man by 12-07: SEO and AEO Desk, SEO and AEO Auditor Desk, Client Reporting and Analytics Desk, IT Tech Domains Desk, Paid Media Creative Desk. PPC, Client Web Support and AI Search Visibility Desks not yet visible. Shawn also shared "R2 - Inbox Manager" with Francis on 12-07 (sorts email, drafts replies, every send behind approval).
 
 The team is organised by job, not one bot per tool: Citations Builder also covers BrightLocal, GBP Manager covers Business Profiles, QA Reviewer does checks.
 
 **Golden rule (Francis, 2026-11-26):** the Grok Bot account handles only ThinkProfits and ThinkProfits' clients. No other agency, and no other agency's clients, may appear in any bot's work, files or memory. Briefs and anything Claude gives Grok follow the same rule.
 
 **Publishing chain:** the creating bot makes the item, then QA Reviewer checks it, then The Man does a final check for quality, readability and credibility, then Francis approves, then the publishing bot acts. Nothing is published without every step.
+
+**Token-saving rules (Francis, 2026-12-02 02:37 PHT, "Do all three"):**
+1. QA is capped at two rounds: round 1 sends one batched list of every issue; round 2 re-checks only the changed lines. Anything still open goes to The Man for a direct fix, or to Francis or the client. Nothing ships with a known error.
+2. Each client has a 2-3 KB `STATE.md` on the Grok Bot box (`/workspace/clients/<client>/STATE.md`): facts, rules, approved asset paths, open decisions, source paths. Bots read it before full drafts; whoever finishes a task updates it.
+3. Handoffs carry only task, path, acceptance criteria and deadline, with no acknowledgement-only replies. The Questions Board reminder goes out only when something changes, plus a Monday recap.
+
+Briefs Claude writes into `E:\GrokBot\tasks\open\` should follow rule 3: short, with path and acceptance criteria.
 
 **Questions Board:** The Man keeps every open question for Francis, Shawn and others on its Questions Board, a cursor.com canvas (link in `from-the-man/merged/2026-11-25_1655_initial-snapshot.md`).
 
@@ -35,4 +43,4 @@ The team is organised by job, not one bot per tool: Citations Builder also cover
 
 **Why:** Grok's first reports (2026-11-24/25) got client industries and dates wrong. Check facts in its notes before merging them, and the newer dated fact from Francis wins.
 
-**Outage and token limit:** Grok Bot usage ran out on 2026-11-27/28 and every routine failed. At the 11-27 scrum the team asked to cut Grok Bot token use and cross-bot chatter (TT-242). Don't assume a scheduled Grok routine ran; check. Latest status: [Grok status 2026-12-01](grok-status-2026-12-01.md).
+**Outage and token limit:** Grok Bot usage ran out on 2026-11-27/28 and every routine failed. At the 11-27 scrum the team asked to cut Grok Bot token use and cross-bot chatter (TT-242). Don't assume a scheduled Grok routine ran; check. Latest status: [Grok status 2026-12-08](grok-status-2026-12-08.md) (earlier: [2026-12-01](grok-status-2026-12-01.md)).

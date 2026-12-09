@@ -66,6 +66,7 @@
 **What they don't do**
 - **Potable (drinking) water.** Never. Raised 2024-09-18 and again 2026-09-11, when content we added was flagged by the client and had to be removed sitewide.
 - **Septic inspections.** Only licensed plumbers / registered onsite wastewater practitioners can do these in BC (Slack, 2024-12-06; live FAQ).
+  - **Wording (Andrew, 2026-12-04 scrum; Francis approved):** every pump-out includes a free **visual inspection** and filter cleaning at no extra charge. Always say "visual inspection", never "certified septic inspection". No certified septic inspections and no septic repairs. This replaces the "visual check" wording suggested in `instagram-findings-2026-12-03.md`. Open with Andrew: is the visual inspection offered standalone?
 - **Septic repairs and drain field replacement.** They pump and maintain; physical repairs go to another company.
 - **Alberta.** They get calls from Alberta (2025-05-06) but don't serve it.
 - Anything outside Chilliwack–Squamish (not "all of BC", corrected 2024-12-06).

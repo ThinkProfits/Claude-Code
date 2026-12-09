@@ -14,7 +14,7 @@
 - Website: https://visionplumbingandheating.com
 - Address: 2600 Acland Rd Unit 8, Kelowna, BC V1X 7J3 (old Leckie Road and Enterprise Way locations are closed; see section 12)
 - Main phone: 250-470-9552 (use this in all content; CallRail swaps it dynamically). Email: info@visionplumbingandheating.com
-- Office hours: Mon–Fri 8–4 (Success Track 2023, *confirm*). Site advertises 24/7 emergency service.
+- Office hours: **Mon–Fri 8–5** (Francis, 2026-12-04: "Vision closes at 5 p.m."; replaces the 2023 Success Track 8–4). Site advertises 24/7 emergency service. GBP Kelowna main hours still show 24/7 (Grok read-only check, 2026-12-04); fix pending.
 - Slogan: "We see your solution." Use it where it fits.
 - Reputation: 4.9 stars, 707 Google reviews (homepage widget, 2026-10-06). Best of Kelowna: gold for Best Plumber 2019–2021, 2023, 2024; silver 2025. Best HVAC: silver 2021–2024, bronze 2025. BBB A+.
 - Timezone: Pacific
@@ -378,4 +378,4 @@ Full detail is in [keywords.md](keywords.md) (2026-10-06).
 - **Sump pump:** the client said to drop it (2026-04-15), but Francis's Aug add-list proposed "sump pump installation kelowna". Andrew's final list correctly omits it.
 - **HRV/ventilation:** excluded (2026-04-15), but Francis's add-list proposed "hrv installation kelowna". Andrew's final list omits it.
 - **Semrush campaign ID:** `11470309_4672343` (July export) vs `11470309_996566` (Aug export).
-- **Hours:** office Mon–Fri 8–4 (2023) vs "24/7 emergency service" sitewide. Confirm the after-hours scope before writing emergency claims.
+- **Hours:** office Mon–Fri 8–5 (Francis, 2026-12-04) vs "24/7 emergency service" sitewide. Confirm the after-hours scope before writing emergency claims.

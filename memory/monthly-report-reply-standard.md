@@ -19,3 +19,4 @@ When replying to a client's monthly report thread in Slack (the automated review
 - No "Waiting on client:" lines in report replies, for any client (Francis, 2026-11-19). Client blockers stay in CARD.md, not in the Slack reply.
 - Wording per client follows the client's rules in clients/<client>/CLIENT.md or CARD.md.
 - Workflow and backlog for this: [[HANDOFF-monthly-report-replies-2026-11-19]] in automations/.
+- Process as a skill (2026-12-08): `.claude/skills/monthly-report-replies/SKILL.md`. Use it for each month's run.

@@ -18,6 +18,8 @@ Durable facts and team rules, shared by everyone who uses this repo. One fact pe
 - [From The Man (Grok Bot) inbox](from-the-man/README.md): notes from Francis's Grok Bot manager; at task start merge any new files into memory, then move them to `from-the-man/merged/`
 - [Grok Bot team](grok-bot-team.md): The Man and its bots (incl. Analytics & Search Data, SEO & AI Briefing, Task Tracker), publishing chain, 06:00 PHT daily digest, golden rule ThinkProfits-only, Claude briefs in E:\GrokBot\tasks\open, all-clients takeover is a later plan
 - [Grok status 2026-12-01](grok-status-2026-12-01.md): digest merge for 11-26 to 12-01: outage, open approvals (own GBP posts not live, client drafts need reactions), Vision, Geraldine, Adaptive, MySaskFarm 404s; Claude-checked items marked
+- [Grok status 2026-12-08](grok-status-2026-12-08.md): digest merge for 12-01 to 12-08: token-saving rules, Vision/Clear Set/MySaskFarm drafts held for Francis, GBP post-queue routine can't read GBP Manager's chat, open approvals
+- [Project Ops setup](project-ops-setup.md): Shawn's 12-02 setup: Projects & Tasks Sheet is source of truth, Projects Manager Desk, one Grok room per client, humans decide bots execute
 - [ThinkProfits site drafts by Grok](thinkprofits-site-drafts-grok.md): TP-3 blog refresh, TP-12, TP-15 approved but held; TP-9 waits on Shawn/Andrew; live-site rule breaks left for now
 - [ThinkProfits own GBP](thinkprofits-own-gbp.md): GBP Manager posts direct Mon/Wed/Fri, 24 posts approved 2026-11-25, 50 unpriced services, wording rules
 - [GBP brain/body split](gbp-brain-body-split.md): Claude researches and writes, Codex executes via handoff files in `gbp-handoffs/`

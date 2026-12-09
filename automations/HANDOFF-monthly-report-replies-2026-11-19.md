@@ -1,6 +1,6 @@
 # Handoff: reply to November 2026 client monthly reports (from session of 2026-11-19)
 
-Start a new session in `E:\ThinkProfits\Claude-Code` and paste or point it at this file.
+**From December 2026 on, use the `monthly-report-replies` skill (`.claude/skills/monthly-report-replies/SKILL.md`).** This file is the November 2026 record.
 
 ## Goal
 
