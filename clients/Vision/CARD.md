@@ -22,7 +22,17 @@ updated: 2026-11-21
 
 **November report reply:** posted 2026-11-21, SEO only ([thread reply](https://thinkprofitscom.slack.com/archives/C052P7H4FUG/p1795194086505199?thread_ts=1793988331.585869&cid=C052P7H4FUG)). Numbers in CLIENT.md "Monthly reports". Next per the reply: export the top-10/20 losers, group by service and refresh/internally link those pages (Nov-Dec); GSC indexing/cannibalisation check on the service pages that slipped (Nov).
 
-**Last activity:** Hard-coded tracking numbers replaced on 8 pages and posts (2026-10-14). GBP posts for 2026-10-12 and 2026-10-15 handed off (week-of-2026-10-12).
+**Last activity (2026-12-12):**
+- **Phone text fixed (Francis approved):** "Call 778-760-2066" (a hard-coded tracking number in the visible text; the link already dialled the main number) changed to "Call 250-470-9552" on two pages.
+  - `/residential/emergency-plumber-kelowna/`: element 5c48e13, revision 37904.
+  - `/vernon-plumbing-hvac/`: element 2780d23, revision 37905.
+  - Made with `wp_update_page_layout`, then an empty PATCH to purge the Kinsta cache. Verified live (cache MISS, no 778-760-2066 left).
+  - Rule: [memory/callrail-phone-number-rule.md](../../memory/callrail-phone-number-rule.md).
+- **Still open (wording, needs Andrew's OK):** both intros still end "to get your new furnace across the Okanagan", and the emergency page has a "Get Your Furnace Fixed" button.
+- **Still open (ask Andrew):** the Vernon page's LocalBusiness schema uses `+1-236-599-6737`, the Vernon GBP number (likely CallRail). Should the Vernon location's schema keep its GBP number, or switch to 250-470-9552?
+- **Revision history check** (who changed the homepage, emergency and Vernon pages, Oct 27 to Nov 25): see [memory/vision-wp-revision-history.md](../../memory/vision-wp-revision-history.md).
+
+**Earlier:** Hard-coded tracking numbers replaced on 8 pages and posts (2026-10-14). GBP posts for 2026-10-12 and 2026-10-15 handed off (week-of-2026-10-12).
 
 ## Where things live
 

@@ -11,6 +11,7 @@ Durable facts and team rules, shared by everyone who uses this repo. One fact pe
 - [Mujo textbook authors + ISBNs (sheet)](mujo-textbook-authors.xlsx): 38 titles, all variant ISBNs, authors from VitalSource (13/38 so far), data flags. Rebuild with `clients/mujo/authors-sheet/build_sheet.py`
 - [SPIEDR](spiedr-context.md): Semrush project 2084675, tracking quirks, internal-linking gaps, `wp-spiedr` MCP
 - [Vision WP MCP Elementor edits](vision-wp-mcp-elementor-edits.md): how to edit Elementor pages via `wp-vision`, plus the Elementor and Kinsta cache steps
+- [CallRail phone number rule](callrail-phone-number-rule.md): Andrew's rule for every CallRail client: only the main number in text, `tel:` links and schema; never a tracking/pool number, not even as visible text
 - [Vision WP revision history](vision-wp-revision-history.md): site times are UTC, Simple History purges after 60 days, pre-Nov 4 homepage = rev 37476, Vernon canonical fix not logged
 - [Hotel Conchita](hotel-conchita-prospect.md): cold prospect, Website + Local SEO pitch
 
