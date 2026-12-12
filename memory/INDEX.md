@@ -11,6 +11,7 @@ Durable facts and team rules, shared by everyone who uses this repo. One fact pe
 - [Mujo textbook authors + ISBNs (sheet)](mujo-textbook-authors.xlsx): 38 titles, all variant ISBNs, authors from VitalSource (13/38 so far), data flags. Rebuild with `clients/mujo/authors-sheet/build_sheet.py`
 - [SPIEDR](spiedr-context.md): Semrush project 2084675, tracking quirks, internal-linking gaps, `wp-spiedr` MCP
 - [Vision WP MCP Elementor edits](vision-wp-mcp-elementor-edits.md): how to edit Elementor pages via `wp-vision`, plus the Elementor and Kinsta cache steps
+- [Vision WP revision history](vision-wp-revision-history.md): site times are UTC, Simple History purges after 60 days, pre-Nov 4 homepage = rev 37476, Vernon canonical fix not logged
 - [Hotel Conchita](hotel-conchita-prospect.md): cold prospect, Website + Local SEO pitch
 
 ## Workflows and tools
@@ -19,6 +20,7 @@ Durable facts and team rules, shared by everyone who uses this repo. One fact pe
 - [Grok Bot team](grok-bot-team.md): The Man and its bots (incl. Analytics & Search Data, SEO & AI Briefing, Task Tracker), publishing chain, 06:00 PHT daily digest, golden rule ThinkProfits-only, Claude briefs in E:\GrokBot\tasks\open, all-clients takeover is a later plan
 - [Grok status 2026-12-01](grok-status-2026-12-01.md): digest merge for 11-26 to 12-01: outage, open approvals (own GBP posts not live, client drafts need reactions), Vision, Geraldine, Adaptive, MySaskFarm 404s; Claude-checked items marked
 - [Grok status 2026-12-08](grok-status-2026-12-08.md): digest merge for 12-01 to 12-08: token-saving rules, Vision/Clear Set/MySaskFarm drafts held for Francis, GBP post-queue routine can't read GBP Manager's chat, open approvals
+- [Grok status 2026-12-12](grok-status-2026-12-12.md): digest merge for 12-08 to 12-12 plus the Clear Set audit/brief: Rules v2.0, Clear Set items 1 and 3 fixed live by Claude (held items listed), W4 decisions, CTR research, Slack 2FA alert, open approvals
 - [Project Ops setup](project-ops-setup.md): Shawn's 12-02 setup: Projects & Tasks Sheet is source of truth, Projects Manager Desk, one Grok room per client, humans decide bots execute
 - [ThinkProfits site drafts by Grok](thinkprofits-site-drafts-grok.md): TP-3 blog refresh, TP-12, TP-15 approved but held; TP-9 waits on Shawn/Andrew; live-site rule breaks left for now
 - [ThinkProfits own GBP](thinkprofits-own-gbp.md): GBP Manager posts direct Mon/Wed/Fri, 24 posts approved 2026-11-25, 50 unpriced services, wording rules
