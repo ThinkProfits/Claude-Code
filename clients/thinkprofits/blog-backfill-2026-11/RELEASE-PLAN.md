@@ -7,7 +7,7 @@ Ten posts fill the gap from 2026-09-22 to 2026-11-24 (one per missing week). The
 | 1 | 2026-11-25 | 01 answer-first, 02 search terms vs keywords, 03 map pack vs organic | built 2026-11-25, commit 90f0dce, awaiting publish |
 | 2 | 2026-12-01 | 04 primary vs secondary conversions, 05 local SEO competitor analysis | built 2026-12-01, commit e6bc476, awaiting publish |
 | 3 | 2026-12-08 | 06 Google Ads vs GA4 vs CRM, 07 internal linking checklist | built 2026-12-08, commit 38e784c, awaiting publish |
-| 4 | 2026-12-15 | 08 GBP suspension, 09 value-based bidding | pending |
+| 4 | 2026-12-15 | 08 GBP suspension, 09 value-based bidding | built 2026-12-16, commit 0221404, awaiting publish (04 relatedPosts → 06, 09 added in commit 713baca) |
 | 5 | 2026-12-22 | 10 office move / change business address | pending |
 
 Order matters: 06 and 09 link to 04, so 04 must go out first. After batch 4, add links from 04 to 06 and 09 (the reviewers flagged this).
