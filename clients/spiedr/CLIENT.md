@@ -11,7 +11,7 @@
 **Business**
 - SPIEDR Ltd. ("SPIEDR™", tagline "We Protect Structures™", tag line on About page "Wet Fuel Won't Burn!"). Designs and manufactures wildfire structure-protection equipment in BC.
 - Pioneered sprinkler trailers and sprinkler kits; manufacturing since 2004. About page claims SPIEDR built "98% of all purchased Structure Protection Trailers in Canada" (*confirm before reusing; client claim, no source*).
-- Website: https://www.spiedr.com (WordPress + WooCommerce shop)
+- Website: https://www.spiedr.com (WordPress + WooCommerce, used as a product catalogue only; no online sales)
 - Sister brand: **Firestorm / wildlandequipment.com**. Billed together as "Spiedr (Firestorm)", but TP's SEO work has only ever been for spiedr.com (Andrew, 2026-02-18).
 - Phone: +1 604-812-3473 (site header and schema)
 - Address (site schema / GBP): 2952 Long Lake Rd, Knutsford, BC V0E 2A0. Contracts use a mailing address: Box 63, 6849 Old Nicola Trail, Quilchena, BC V0E 2R0. GBP drafts label the location "Knutsford/Kamloops".
@@ -46,7 +46,7 @@
 **What they do**
 - **Sprinkler trailers / Structure Protection Units (SPU):** Fire Service Trailers, Industry Wildfire Protection Trailer, 1 KM WETLINE™ trailer, community wet-line trailers
 - **Sprinkler kits:** wildland sprinkler kits, Deluge (protects 4 structures), RAINMAKER™ sprinkler, roof sprinkler systems, structure protection sprinklers
-- **Fire pumps:** WATERAX pumps (Mark-3, BB-4, Striker, Rancher, B2X etc.), sold through the WooCommerce shop. SPIEDR is a WATERAX reseller, not the manufacturer.
+- **Fire pumps:** WATERAX pumps (Mark-3, BB-4, Striker, Rancher, B2X etc.), listed as WooCommerce products but **not sold online**: buyers contact SPIEDR for a quote. SPIEDR is a WATERAX reseller, not the manufacturer.
 - **Wildfire consulting** (`/services/wildfire-consulting/`): FireSmart/FIREWISE assessments, fuel management, community protection systems, land development. Client says FireSmart/FIREWISE accredited (*confirm accreditation detail*).
 - **Fire-fighting equipment rentals** (`/fighting-equipment-rentals/`)
 - **Wildfire firefighting training in BC** (`/wildfire-fighting-training/`; Semrush also shows `/training/` ranking for "wrts")
@@ -57,7 +57,7 @@
 - Trailer manufacturing: "not pursuing as much as before" (2023). *Confirm current position; the 2026 homepage leads with trailers.*
 - Government work won through bidding: lower priority.
 - Small homeowner jobs: lower priority (still acknowledged in content, never the lead).
-- WATERAX: client wanted to stop selling some WATERAX products but stay associated with the brand (2023). The pumps are still sold in the shop. *Confirm.*
+- WATERAX: client wanted to stop selling some WATERAX products but stay associated with the brand (2023). The pumps are still listed on the site, but not sold online. **Online sales stopped:** the cart and checkout pages were set to draft on 2022-05-03 (both URLs 404), and the last WooCommerce order was 2022-06-23 (45 orders in total). At the "Spiedr and Think 2nd Meeting" on 2026-03-18, the site was set as a "show and tell" catalogue, not e-commerce (Gemini meeting notes, forwarded by Shawn on 2026-03-28). PayPal is still enabled in WooCommerce but can't be reached (checked 2026-12-18). Product pages still show prices and Add to cart, so the plan is to switch to catalogue mode with a Request a quote button.
 
 **Regulatory / claims**
 - No licence-number rule found (unlike John Sadler).
