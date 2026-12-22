@@ -8,31 +8,32 @@
 
 Hi Andrew, here's where the Aloha site stands.
 
-*Status:* The pages are built, but the site isn't ready to launch and isn't published. The last Lovable changes were on Nov 25.
+*Status:* The pages are built, but the site isn't ready to launch and isn't published. The newest fixes (Dec 22) are in a Lovable draft that still needs review before we merge it.
 
 *What's been done*
 • Apr 28 to May 2: first build, including the homepage, services, About/team, VIP, Retreats, careers and blog layout
 • July: old branding and contact details removed, and local area pages added (9 remain after we dropped the areas Dani doesn't serve)
-• September: page titles and descriptions
+• September: unique titles, descriptions, social tags and schema on every page, plus a sitemap
 • October, mostly from Shawn's call: 7 massage pages and 4 facial pages, prices matched to Acuity with booking links, a What to Expect page, new menu, footer and logo, and couples massage removed
 • November: full SEO audit, keyword research, a redirect map for about 45 current URLs, and fixes to wording, titles, schema and internal links
+• December (in the draft, not merged): GTM with booking, phone and email click tracking, Contact and Privacy Policy pages, all 15 full blog posts with Dani's byline, and the 4 non-working forms replaced with email and call buttons
 
 *What's left before launch*
 • Make page content readable to Google without JavaScript
-• Connect the 4 forms (they don't send anywhere yet)
-• Add GTM/GA4
+• Review and merge the December draft, and confirm clicks show up in GA4
+• Decide whether email and call buttons are enough, or if we want real forms
 • Set up the domain and 301 redirects
-• Move over the full blog posts (12 are placeholders and 3 are missing)
+• Edit blog lines that mention couples or evening appointments, which Dani doesn't offer
 • Finalize waxing prices and retreat dates, and replace the sunset hero photo
 
 *What we can reuse from Geraldine's sites*
 • Page setup: her sites send full page content to Google, with working redirects and 404s. I'd like to scope moving Aloha to the same setup first, since it affects most of the technical list.
-• Forms: reuse her email setup, Slack alerts and weekly form summary, then test every form before launch
-• Tracking: hers was added around launch. For Aloha, let's have it tested beforehand.
+• Forms: reuse her email setup, Slack alerts and weekly form summary if we go with real forms, then test each one before launch
+• Tracking: hers was added around launch. Aloha's is already in the draft, so we can test it beforehand.
 • Indexing: Google picked up a "noindex" tag on the Estate Options homepage at launch. We'll check for that on launch day, then submit the sitemap and request indexing for the key pages.
 • Blog: reuse her blog structure, where each new post is one file and the sitemap updates itself
 
-These are planned for Aloha, not built yet.
+Apart from the tracking draft, these are planned for Aloha, not built yet.
 
 *What we need:* Shawn's and Dani's decisions on the domain/business name, hosting, couples wording, waxing and retreats, plus daytime photos and facial details from Dani. I have the decision list ready for Shawn.
 
@@ -55,5 +56,5 @@ These are planned for Aloha, not built yet.
 
 ## Sources
 
-- Aloha: Lovable edit history (project f52a47a4), source check 2026-12-22, `new-site-seo-audit-2026-11-25.md`
+- Aloha: Lovable edit history (project f52a47a4) and requests read 2026-12-22, including draft `drft_01maf3e1bdf5vvd9gasn045z9c`, `new-site-seo-audit-2026-11-25.md`
 - Geraldine: both live sites checked 2026-12-22 (titles and H1s in the served HTML, 301s and GTM on both; an unknown URL returns a real 404 on both). Estate Options package.json shows TanStack Start; its edit history shows forms, email, Slack alerts and tracking set up Nov 18-20 (Pacific). The noindex finding is from `../estate-options/report-baseline-2026-11.md`.

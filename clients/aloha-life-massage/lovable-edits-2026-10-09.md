@@ -117,3 +117,21 @@ Read from source at the latest commit, `fa98f89` (2026-11-25). Not published, no
 | P0-10 | Retreats | Open: 2026 dates, one retreat in Hana (D7) |
 
 Also open: sunset homepage hero, and no "massage" in the homepage H1.
+
+## Unmerged draft, 2026-12-22
+
+Draft "2026-12-22 SEO/UX fixes: GTM, Privacy/Contact, forms, 15 blogs" (`drft_01maf3e1bdf5vvd9gasn045z9c`), created 14:45 UTC. This updates the status check above: that table describes the main version, which is still `fa98f89`. Lovable's history doesn't show who sent the requests.
+
+| Commit | What it did |
+|---|---|
+| 3e1873f | GTM-55VXMC3 plus booking, phone and email click events; `/contact` and `/privacy-policy` with footer links; the 4 toast-only forms replaced with email/call buttons |
+| 44ddc41 | All 15 full posts imported from the live site; Dani byline and Person author schema |
+| d0000fa | QA round: FAQ questions, comparison tables and internal links restored in the blogs; Lovable hosting section removed from the privacy page |
+
+Lovable reports the build and all 53 tests passing. We have not checked the draft visually.
+
+Before merging:
+- Confirm GA4 receives the events (Lovable says this was not tested).
+- Confirm `info@alohalifemassage.com` with Dani. CLIENT.md says Dani no longer uses the old Aloha address and wanted it removed from the site, and the new buttons all send there.
+- Lovable flagged that the imported blogs mention couples treatments and evening/sunset appointments. The later QA files were not checked for this.
+- `sitemap.xml` was left unchanged on purpose, so it lacks the 2 new pages and 3 added posts.
