@@ -1,7 +1,7 @@
 ---
 type: card
 client: mujo
-updated: 2026-11-21
+updated: 2026-12-22
 ---
 
 # Mujo Learning Systems: card
@@ -9,6 +9,8 @@ updated: 2026-11-21
 **Status:** SEO retainer (10 hours/month, often overrun by security and dev work); PPC status unconfirmed. Britt's 2026-10-08 schema request is mostly done: hub, FAQ and WebPage schema are live, and Book schema is live on all 38 products (2026-11-01/02, per-product Rank Math custom schema plus WPCode snippet 30513 removing WooCommerce's duplicate markup).
 
 **Next step:** Tell Brittni the Book schema is live (live Rich Results Test passed 2026-11-02, 0 errors), ask for Mujo's shipping/returns policy for the remaining optional fields, and re-push schema after any WooCommerce price change (steps in the handoff, section 7).
+
+**Technical fixes (2026-12-22):** Francis wants technical fixes only for now, no content or click-rate title rewrites. Queue is ready but not applied: [technical-fix-queue-2026-12-22.md](technical-fix-queue-2026-12-22.md). Waiting on a new `wp-mujo` key (401) and a Search Console sign-in.
 
 **Blocked on client:** Shop page index or noindex; the product consolidation decision; the HS/HE title and H1 pattern; current proof points and the ADA claim; whether local SEO / GBP is paused or active.
 
