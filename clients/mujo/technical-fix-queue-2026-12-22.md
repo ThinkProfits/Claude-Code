@@ -2,7 +2,7 @@
 
 Scope set by Francis on 2026-12-22: technical fixes only. No content work, and no title or description rewrites for low click rate. A title or description is only in scope if it is actually wrong.
 
-**Status: nothing applied yet.** `wp-mujo` rejects its API key (401), the browser pane is not signed in to WordPress or Google, and the Search Console connector blocks sitemap deletion.
+**Status: Search Console cleanup done, website fixes not started.** All WordPress items below are waiting on access: `wp-mujo` rejects its API key (401; the address and header format in the config are correct), and the browser pane is not signed in to WordPress.
 
 **How this was checked:** Search Console URL inspection (30 URLs) and about 20 pages opened in the browser on 2026-12-22. This is a sample, not a full crawl: Mujo's bot protection returns 403 to scripts, and Semrush Site Audit has no API units.
 
@@ -30,9 +30,9 @@ Scope set by Francis on 2026-12-22: technical fixes only. No content work, and n
 
 Note: removing "- 1 Page Sales" makes that title identical to `/higher-education/`. Decide whether the page should exist separately.
 
-## Needs Search Console sign-in
+## Done: Search Console sitemaps (2026-12-22)
 
-Remove 6 old sitemaps and keep `https://www.mujo.com/sitemap_index.xml`:
+Removed 6 old or duplicate sitemaps. Verified afterwards: 6 remain, all with 0 errors and 0 warnings, including the main `https://www.mujo.com/sitemap_index.xml` (286 URLs). Removed:
 `https://www.mujo.com/product_sitemap.xml`, `https://www.mujo.com/tribe_events-sitemap.xml`, `https://www.mujo.com/sitemap.html`, `https://www.mujo.com/sitemap.xml`, `https://mujo.com/sitemap_index.xml`, `http://www.mujo.com/sitemap_index.xml`
 
 ## Needs Andrew or Kinsta

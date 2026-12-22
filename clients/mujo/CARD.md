@@ -10,7 +10,7 @@ updated: 2026-12-22
 
 **Next step:** Tell Brittni the Book schema is live (live Rich Results Test passed 2026-11-02, 0 errors), ask for Mujo's shipping/returns policy for the remaining optional fields, and re-push schema after any WooCommerce price change (steps in the handoff, section 7).
 
-**Technical fixes (2026-12-22):** Francis wants technical fixes only for now, no content or click-rate title rewrites. Queue is ready but not applied: [technical-fix-queue-2026-12-22.md](technical-fix-queue-2026-12-22.md). Waiting on a new `wp-mujo` key (401) and a Search Console sign-in.
+**Technical fixes (2026-12-22):** Francis wants technical fixes only for now, no content or click-rate title rewrites. 6 old sitemaps removed from Search Console. Website fixes are queued but not applied: [technical-fix-queue-2026-12-22.md](technical-fix-queue-2026-12-22.md). Waiting on a new `wp-mujo` key (401) or a WordPress sign-in.
 
 **Blocked on client:** Shop page index or noindex; the product consolidation decision; the HS/HE title and H1 pattern; current proof points and the ADA claim; whether local SEO / GBP is paused or active.
 
