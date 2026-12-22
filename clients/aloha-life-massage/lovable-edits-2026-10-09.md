@@ -80,7 +80,7 @@ Booking site: https://AlohaLifeMassageAppointmentBooking.as.me/ . Acuity shows p
 
 ## Still open
 
-- **1. Logo / brand name "Aloha Life Mobile Massage & Spa"**: blocked until the Canva connector is authorized in claude.ai connector settings. Plan: edit the plumeria logo subline "MOBILE SPA" to "MOBILE MASSAGE & SPA" in white and dark versions, upload them to Lovable as image swaps only, then update `BRAND` in `src/data/site.ts`, meta and schema.
+- **1. Logo / brand name "Aloha Life Mobile Massage & Spa"**: the homepage header now shows the "MOBILE MASSAGE & SPA" logo (seen in the Lovable screenshot, 2026-12-22). The dark version was not checked. **Still open:** page copy and meta still say "Aloha Life Mobile Spa". Update `BRAND` in `src/data/site.ts`, meta and schema once Shawn settles the business name (D1).
 - **7. Turn PPC back on**: needs someone with Google Ads access. No write access from Claude. Conversion tracking has been down about 90% year over year since June 2026, so fix tracking first or the campaign runs blind. Suggested budget US$5–20/day, depending on season and whether tracking is fixed. Keep the Hana/Nahiku/Wailuku/Kahului exclusions and the adult-intent negatives.
 - **11. Footer GBP reviews**: decision is a free widget (e.g. Trustindex). A team member creates the widget account and connects the GBP, then gives the embed code to Lovable to place in `#footer-reviews`. The hard-coded "240+ reviews" stays until then (GBP had 257 in Aug 2026).
 - Valentine's couples blog (`src/data/blog.ts`, slug `couples-massage-maui-valentines-in-room-guide`) still promotes couples and side-by-side massage and a "sunset slot". The wedding blog also says "couples massage the evening before". Needs a decision: rewrite or remove.
@@ -96,3 +96,24 @@ Source: [new-site-seo-audit-2026-11-25.md](new-site-seo-audit-2026-11-25.md). On
 | 3 | Titles ≤60 chars (suffix "Aloha Life"), 3 meta descriptions, area H1 → "Mobile Massage in <Area>, Maui", Deep Tissue + Premium hub links, hub durations, "guaranteed" H2 removed, superlatives/area-scope fixes. Homepage H1 NOT changed (Shawn's call). Join Our Team and Retreats titles left long (not in scope). Two blog metaTitles are 61 characters. | fa98f89 | Yes (grep: no "guaranteed", area H1 + hub links present) |
 
 Not done (need decisions D1–D8 in the audit): prerender/SSR, server 301s, domain/NAP, forms, analytics, blog re-import, waxing, retreats.
+
+## Status check 2026-12-22
+
+Read from source at the latest commit, `fa98f89` (2026-11-25). Not published, no edits since. One Lovable draft exists ("Aloha Life Massage", created 2026-10-08) with no edits in it. Pages were not checked visually beyond the homepage screenshot. Page speed and Lovable's hosting options (prerendering, real 301s) are untested.
+
+**Built:** 46 URLs in `sitemap.xml`: home, 3 service hubs, 7 massage pages, VIP, 4 facial pages, Brazilian waxing, service-area hub + 9 areas, About, What to Expect, Retreats, Reviews, FAQ, Join Our Team, blog index + 12 posts.
+
+| Audit # | Blocker | Status |
+|---|---|---|
+| P0-1 | Prerender / SSR | Open: nothing in `package.json`, `index.html` body is an empty `#root` |
+| P0-2 | Sitewide `noindex, nofollow` | Still on. Correct before launch, remove at cut-over |
+| P0-3 | Production domain | Open: still `maui-zen-on-demand.lovable.app` (D1) |
+| P0-4 | Server-side 301s | Open: `<Navigate>` only, old-site URLs not mapped in code |
+| P0-5 | Soft 404s | Partly fixed: `noindex` added to NotFound (d734235), no real 404 status set up |
+| P0-6 | Forms | Open: all 4 only show a success toast. No Lovable database enabled |
+| P0-7 | Analytics | Open: no GTM found |
+| P0-8 | Blog | Open: 12 stubs, 3 posts missing |
+| P0-9 | Waxing | Open: placeholder prices, some below the $150 wax-only minimum (D6) |
+| P0-10 | Retreats | Open: 2026 dates, one retreat in Hana (D7) |
+
+Also open: sunset homepage hero, and no "massage" in the homepage H1.

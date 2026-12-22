@@ -1,7 +1,7 @@
 ---
 type: card
 client: aloha-life-massage
-updated: 2026-11-25
+updated: 2026-12-22
 ---
 
 # Aloha Life Massage: card
@@ -16,7 +16,11 @@ updated: 2026-11-25
 
 **New-site SEO audit (2026-11-25):** full page-by-page audit, Keyword Planner research and the 301 map: [new-site-seo-audit-2026-11-25.md](new-site-seo-audit-2026-11-25.md). 10 launch blockers (no prerender, fake forms, client-side redirects, truncated blog, no analytics). Decisions D1–D8 need Shawn/Dani.
 
-**Last activity:** Facial service pages and the site-wide imagery problem logged 2026-10-14 (lovable-edits-2026-10-09.md). No GBP handoffs (not on the GBP pipeline).
+**New-site status check (2026-12-22):** pages are built (46 URLs in the sitemap) but the site is not ready to launch. No Lovable changes since 2026-11-25 (commit `fa98f89`), not published. Of the 10 launch blockers, 9 are open and 1 (404s) is partly fixed. Details: [lovable-edits-2026-10-09.md](lovable-edits-2026-10-09.md), "Status check 2026-12-22". The decision list for Shawn is still marked unsent: [shawn-decisions-draft-2026-11-26.md](shawn-decisions-draft-2026-11-26.md). Proposed next build step (not started, needs Francis's OK): restore the full blog content.
+
+**December report reply:** drafted 2026-12-08, marked not posted, needs Francis's OK: [slack-reply-draft-2026-12-report.md](slack-reply-draft-2026-12-report.md).
+
+**Last activity:** SEO safe fixes in Lovable 2026-11-25 (wording, schema, titles, area headings). No GBP handoffs (not on the GBP pipeline).
 
 ## Where things live
 
