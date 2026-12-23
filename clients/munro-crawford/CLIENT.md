@@ -208,6 +208,13 @@ Full detail is in [keywords.md](keywords.md) (2026-10-06).
 
 **FAQ schema on every post and page** (Andrew, 2026-12-01). Every Munro blog since the May 2026 separation-agreement post shipped **without FAQ schema**, with inconsistent FAQ styling. Easy Accordion (schema on) is the default. Pasting styled accordion HTML plus hand-coded `FAQPage` JSON-LD is also acceptable, but only if every later edit to a question or answer updates the JSON-LD too (the plugin exists so nobody has to remember that). This rule applies to all clients.
 
+**WordPress publishing settings** (added 2026-12-23 after the November blog went live with all of these wrong). Check on every post:
+- Set the page option `show_header_sidebars` to `false`. When it is `true`, Archives and Categories widgets appear above the post.
+- Set real categories. `/blog/avoiding-probate-bc/` uses Legal Info, Legal Tips, Planning, and Wills and Estates. Never leave a post in Uncategorized.
+- Slug without the `blog-` prefix, because the URL already has `/blog/`.
+- FAQ through Easy Accordion with schema on (duplicate group 14399). **Do not hand-code FAQ JSON-LD in page content here:** the site strips its square brackets and the schema breaks.
+- The Munro WordPress connector cannot open or create Easy Accordion groups, so those are built in wp-admin.
+
 **Andrew's edits to the November 2026 blog** (Slack, 2026-12-01; sent to the client for approval). Largely good. What he fixed:
 - **Legal accuracy:** corrected details against the current BC Acts: section 7 and 9 powers, capacity tests, monitor rules, who can act as attorney, substitute decision maker rules. Check each legal detail against the Act itself.
 - **Unverified claims:** narrowed the Nidus registry and firm-history claims to what can be verified. Bolded the house and hospital visits line until the firm confirms it (bold = flag for client confirmation).
@@ -302,9 +309,9 @@ Full detail is in [keywords.md](keywords.md) (2026-10-06).
   - 4 service pages need FAQ schema.
   - Root cause: hand-coded JSON-LD in page content loses every `[ ]` array on output, which makes the JSON invalid. Never hand-code it in content again.
   - The same breakage hits about 20 more pages, likely including the Person schema on /our-team/.
-  - Needs wp-admin; there is no Munro WP MCP.
+  - **Update 2026-12-23:** the `wp-munro-crawford` connector now exists, but it cannot open Easy Accordion groups, so the rebuild still needs wp-admin. The scope is now 7 blogs (the November post was added) and 4 service pages. Nothing on their FAQs has been changed. Text ready to paste: `reports/faq-rebuild-paste-ready-2026-12-23.md`. `/faqs/` is already clean.
 - [ ] Publish the Aug/Sept/Oct 2026 blogs and post them on GBP (approved 2026-10-31). *Confirm done.*
-- [ ] November blog: waiting on client approval (sent 2026-12-01). Confirm the house/hospital visits claim with the firm.
+- [ ] November blog: live at `/blog/power-of-attorney-vs-representation-agreement-bc/`. Layout, categories and slug fixed 2026-12-23. Its FAQ still needs the Easy Accordion rebuild. Confirm the house/hospital visits claim with the firm.
 - [ ] Watch for wrong or templated contact info on client sites. Andrew found and fixed it on the Munro homepage (2026-07-25).
 
 **Blog backlog**

@@ -1,0 +1,413 @@
+{
+ "post_id": 4110,
+ "post_type": "page",
+ "title": "What to Do After a Breakdown on a BC Highway",
+ "builder": "elementor",
+ "builder_label": "Elementor",
+ "builder_version": "4.4.3",
+ "version": "80a684d5bb9fcf79",
+ "element_count": 17,
+ "editable": true,
+ "elements": [
+  {
+   "address": "a440bb4",
+   "type": "section",
+   "settings": {
+    "premium_tooltip_text": "Hi, I'm a global tooltip.",
+    "premium_tooltip_position": "top,bottom",
+    "structure": "34",
+    "ma_el_slider_delay": "5000",
+    "pa_condition_repeater": []
+   },
+   "children_count": 3,
+   "children": [
+    {
+     "address": "a5da067",
+     "type": "column",
+     "settings": {
+      "_column_size": 16,
+      "_inline_size": 8.506,
+      "ma_el_slider_delay": "5000",
+      "pa_condition_repeater": [],
+      "premium_tooltip_text": "Hi, I'm a global tooltip.",
+      "premium_tooltip_position": "top,bottom"
+     },
+     "children_count": 0
+    },
+    {
+     "address": "7fb6012",
+     "type": "column",
+     "settings": {
+      "_column_size": 66,
+      "_inline_size": 82.316,
+      "ma_el_slider_delay": "5000",
+      "pa_condition_repeater": [],
+      "premium_tooltip_text": "Hi, I'm a global tooltip.",
+      "premium_tooltip_position": "top,bottom"
+     },
+     "children_count": 1,
+     "children": [
+      {
+       "address": "35cc4a7",
+       "type": "text-editor",
+       "text": "Quick answer: If your car breaks down on a BC highway, pull as far onto the shoulder as you safely can, turn on your hazard lights, and in most cases stay insi…",
+       "settings": {
+        "editor": "<div style=\"background:#222222; border-radius:12px; padding:28px 24px; margin:0 0 24px;\">\n  <p style=\"color:#ffffff; font-style:italic; text-align:left; line-height:1.9; margin:0;\">\n    <strong>Quick answer:</strong> If your car breaks down on a BC highway, pull as far onto the shoulder as you safely can, turn on your hazard lights, and in most cases stay inside with your seatbelt on while you call for help. Only leave the vehicle if staying puts you at greater risk and there's a safer spot away from traffic to move to.\n  </p>\n</div>",
+        "typography_typography": "custom",
+        "typography_font_family": "Roboto",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 14,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 14,
+         "sizes": []
+        },
+        "typography_font_weight": "300",
+        "typography_font_style": "normal",
+        "typography_line_height": {
+         "unit": "px",
+         "size": 14,
+         "sizes": []
+        },
+        "typography_line_height_tablet": {
+         "unit": "em",
+         "size": 1,
+         "sizes": []
+        },
+        "typography_line_height_mobile": {
+         "unit": "em",
+         "size": 1,
+         "sizes": []
+        },
+        "pa_condition_repeater": [],
+        "premium_tooltip_text": "Hi, I'm a global tooltip.",
+        "premium_tooltip_position": "top,bottom",
+        "__globals__": {
+         "text_color": "globals/colors?id=secondary"
+        }
+       },
+       "children_count": 0
+      }
+     ]
+    },
+    {
+     "address": "8f3a483",
+     "type": "column",
+     "settings": {
+      "_column_size": 16,
+      "_inline_size": 8.51,
+      "ma_el_slider_delay": "5000",
+      "pa_condition_repeater": [],
+      "premium_tooltip_text": "Hi, I'm a global tooltip.",
+      "premium_tooltip_position": "top,bottom"
+     },
+     "children_count": 0
+    }
+   ]
+  },
+  {
+   "address": "c68637d",
+   "type": "section",
+   "settings": {
+    "premium_tooltip_text": "Hi, I'm a global tooltip.",
+    "premium_tooltip_position": "top,bottom",
+    "ma_el_slider_delay": "5000",
+    "pa_condition_repeater": []
+   },
+   "children_count": 1,
+   "children": [
+    {
+     "address": "a434426",
+     "type": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null,
+      "ma_el_slider_delay": "5000",
+      "pa_condition_repeater": [],
+      "premium_tooltip_text": "Hi, I'm a global tooltip.",
+      "premium_tooltip_position": "top,bottom"
+     },
+     "children_count": 1,
+     "children": [
+      {
+       "address": "332543b",
+       "type": "image",
+       "image": {
+        "id": 4112,
+        "url": "https://www.jamiedavistowing.com/wp-content/uploads/2026/11/Gemini_Generated_Image_jvsnmtjvsnmtjvsn-scaled.jpeg"
+       },
+       "settings": {
+        "image": {
+         "url": "https://www.jamiedavistowing.com/wp-content/uploads/2026/11/Gemini_Generated_Image_jvsnmtjvsnmtjvsn-scaled.jpeg",
+         "id": 4112,
+         "size": "",
+         "alt": "",
+         "source": "library"
+        },
+        "pa_condition_repeater": [],
+        "premium_tooltip_text": "Hi, I'm a global tooltip.",
+        "premium_tooltip_position": "top,bottom"
+       },
+       "children_count": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "address": "256fe2e",
+   "type": "section",
+   "settings": {
+    "premium_tooltip_text": "Hi, I'm a global tooltip.",
+    "premium_tooltip_position": "top,bottom",
+    "ma_el_slider_delay": "5000",
+    "pa_condition_repeater": []
+   },
+   "children_count": 1,
+   "children": [
+    {
+     "address": "208b737",
+     "type": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null,
+      "ma_el_slider_delay": "5000",
+      "pa_condition_repeater": [],
+      "premium_tooltip_text": "Hi, I'm a global tooltip.",
+      "premium_tooltip_position": "top,bottom"
+     },
+     "children_count": 1,
+     "children": [
+      {
+       "address": "17b50d8",
+       "type": "text-editor",
+       "text": "Breaking down on a quiet city street and breaking down on the Coquihalla are not the same situation. BC’s mountain corridors have several things working agains…",
+       "settings": {
+        "editor": "<span style=\"font-weight: 400;\">Breaking down on a quiet city street and breaking down on the Coquihalla are not the same situation. BC’s mountain corridors have several things working against you at once:</span>\n<ul>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>High speeds.</b><span style=\"font-weight: 400;\"> Speed limits run up to 120 km/h on the Coquihalla.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Narrow shoulders.</b><span style=\"font-weight: 400;\"> Some stretches leave little room between a stopped vehicle and traffic.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Fast-changing weather.</b><span style=\"font-weight: 400;\"> Conditions on a mountain pass can turn quickly.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Spotty cell coverage.</b><span style=\"font-weight: 400;\"> There are long stretches with weak or no signal, depending on your carrier.</span></li>\n</ul>\n<span style=\"font-weight: 400;\">That changes what “safe” looks like while you wait. This guide covers what to do in the minutes after your car breaks down on Highway 5, Highway 1 through Rogers Pass and the Kicking Horse Canyon, or the Fraser Canyon, and how to get help on the way quickly.</span>\n<h2><span style=\"font-weight: 400;\">Get Out of the Travel Lane</span></h2>\n<span style=\"font-weight: 400;\">Your first move is getting as far right as you safely can. Signal, ease off the gas at the first sign of trouble, and try to stop on level ground with a clear view behind you.</span>\n\n<span style=\"font-weight: 400;\">Shoulder width varies a lot on mountain highways. Some stretches, particularly two-lane canyon sections and construction zones, leave very little room between a stopped vehicle and passing traffic. If your car is still rolling and you can safely coast to a wider shoulder, a pullout, a chain-up area or a brake check area, do it. A few extra metres of clearance from the lane matters, especially with trucks passing at highway speed.</span>\n\n<span style=\"font-weight: 400;\">If you end up in a brake check area, pull as far forward and out of the way as you can. Trucks over 5,500 kg are required to stop at brake checks before steep descents, so expect heavy traffic coming in behind you.</span>\n\n<span style=\"font-weight: 400;\">If your brakes fail on a downhill grade, use a runaway lane. These escape ramps, found on routes like the Coquihalla, are built to stop out-of-control vehicles. They’re mostly used by heavy trucks, but brake loss can happen to any vehicle. Decide early, before your speed gets out of hand. For any other breakdown, never stop in or in front of a runaway lane, since a vehicle without brakes may need it.</span>\n\n<span style=\"font-weight: 400;\">If you can’t get off the road at all, turn on your hazards and keep everyone in the vehicle with seatbelts on unless it’s unsafe to stay.</span>\n<h2><span style=\"font-weight: 400;\">Make Yourself Visible</span></h2>\n<span style=\"font-weight: 400;\">Hazard lights go on the moment you stop, day or night. In heavy rain or blowing snow, they may be the only warning other drivers get.</span>\n<ul>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Hazard lights first.</b><span style=\"font-weight: 400;\"> It’s the fastest signal you can give, so do it before you reach for your phone.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Warning triangles or flares.</b><span style=\"font-weight: 400;\"> If you carry them, and can place them without walking into traffic, set them behind your vehicle to give approaching drivers earlier warning, especially before a curve.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Dome light at night.</b><span style=\"font-weight: 400;\"> It makes your vehicle easier to see as a stopped object and helps a tow truck or emergency crew find you.</span></li>\n</ul>\n<h2><span style=\"font-weight: 400;\">Should You Stay in Your Car or Get Out?</span></h2>\n<b>Stay in your car.</b><span style=\"font-weight: 400;\"> On a highway, staying inside with your seatbelt on is almost always the safest option. Your vehicle gives you protection that you don’t have standing on the shoulder, where you’re exposed to anyone who drifts out of their lane, loses traction or doesn’t see you in time.</span>\n\n<span style=\"font-weight: 400;\">Getting out is only worth considering in rare situations, such as when you believe your vehicle is likely to be struck from behind. Even then,</span><a href=\"https://www.caasco.com/advocacy/road-safety/stranded-driver/car-breakdown-tips\"> <span style=\"font-weight: 400;\">CAA’s stranded-driver guidance</span></a><span style=\"font-weight: 400;\"> says to leave only if there’s a safer area away from the highway to move to, such as behind a guardrail or well up a slope.</span>\n\n<span style=\"font-weight: 400;\">If you do have to get out:</span>\n<ul>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Be absolutely certain no traffic is coming before you open a door or step out.</b><span style=\"font-weight: 400;\"> Check your mirrors and look back over your shoulder. On a mountain highway, vehicles can come around a curve with little warning, and conditions can hide them until they’re close.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Exit on the side away from traffic.</b></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Move directly to the safer spot.</b><span style=\"font-weight: 400;\"> Don’t linger beside the vehicle.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Never stand behind or directly in front of your vehicle.</b></li>\n</ul>\n<span style=\"font-weight: 400;\">If there’s smoke or fire, you need to get out, but the same rule applies: check for traffic first, then move everyone well away from the vehicle and the road before calling 911.</span>\n<h2><span style=\"font-weight: 400;\">What to Keep in Your Vehicle for BC Highways</span></h2>\n<span style=\"font-weight: 400;\">A small kit turns an uncomfortable wait into a manageable one, especially on dangerous mountain passes like the Coquihalla in BC winters:</span>\n<ul>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Reflective vest and warning triangles or flares</b><span style=\"font-weight: 400;\">, so you’re visible if you do have to step out.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Blanket and warm layers, even in summer.</b><span style=\"font-weight: 400;\"> Mountain passes can be much colder than the valleys, especially after dark.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Charged phone and a backup battery pack.</b><span style=\"font-weight: 400;\"> On stretches with spotty coverage, you want every bit of battery available for when you find a signal.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Water, snacks and a flashlight</b><span style=\"font-weight: 400;\">, for a wait that runs longer than expected.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Winter supplies from October to April:</b><span style=\"font-weight: 400;\"> a scraper, snow brush, warm gear and properly rated tires.</span><a href=\"https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/winter-tire-and-chain-up-routes\"> <span style=\"font-weight: 400;\">Winter tires or chains are required on most BC routes from October 1 to April 30</span></a><span style=\"font-weight: 400;\">, with requirements ending March 31 on select highways outside mountain passes and high-snowfall areas.</span></li>\n</ul>\n<h2><span style=\"font-weight: 400;\">Who Should You Call If Your Vehicle Breaks Down?</span></h2>\n<b>For a routine mechanical breakdown</b><span style=\"font-weight: 400;\"> with no one in danger, call </span><a href=\"https://www.jamiedavistowing.com/\"><span style=\"font-weight: 400;\">a towing or roadside assistance provider</span></a><span style=\"font-weight: 400;\"> directly.</span>\n\n<b>Call 911 if:</b>\n<ul>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">anyone is hurt,</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">there’s a fire or collision,</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">your vehicle is stopped in a live lane where it could be hit, or</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">you’re stuck or stranded in severe weather.</span></li>\n</ul>\n<b>Before or while you call,</b><span style=\"font-weight: 400;\"> check</span><a href=\"https://www.drivebc.ca/\"> <span style=\"font-weight: 400;\">DriveBC</span></a><span style=\"font-weight: 400;\"> for current conditions and closures on your stretch of highway. It helps you describe the situation and tells you whether weather or an incident ahead may affect how quickly help can reach you.</span>\n<h3><span style=\"font-weight: 400;\">When you call, have these ready:</span></h3>\n<ul>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">your highway and direction of travel,</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">the nearest exit, landmark or last town you passed,</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">what happened, and</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">whether your vehicle has any special towing needs.</span></li>\n</ul>\n<h3><span style=\"font-weight: 400;\">What If You Don’t Have Cell Service?</span></h3>\n<span style=\"font-weight: 400;\">On the Coquihalla, the Trans-Canada through the passes and the Fraser Canyon, there are long stretches with weak or no cell coverage, and how much signal you get often depends on your carrier.</span>\n\n<span style=\"font-weight: 400;\">If you can’t get a signal, staying with your vehicle is usually the safer choice. A vehicle is warmer and safer for you, and easier for passing traffic or highway patrol to spot than a person on foot, especially in snow or at night.</span>\n\n<span style=\"font-weight: 400;\">If you run the engine for heat, make sure the exhaust pipe isn’t blocked by snow. Walking to find a signal should be a last resort, weighed against distance, weather and visibility to traffic.</span>\n<h2><span style=\"font-weight: 400;\">What Not to Do If Your Vehicle Breaks Down</span></h2>\n<ul>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Don’t stand behind your vehicle to flag down traffic.</b><span style=\"font-weight: 400;\"> It puts you directly in the path of anyone who doesn’t see you in time, and a phone call gets help there faster.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Don’t try a roadside repair next to live traffic.</b><span style=\"font-weight: 400;\"> Even a quick look under the hood means turning your back to vehicles moving at highway speed. Get to a safer spot first, or wait for help.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Don’t try to push the vehicle off the road yourself.</b><span style=\"font-weight: 400;\"> If it won’t move under its own power, leave it and focus on staying safe.</span></li>\n</ul>\n<h2><span style=\"font-weight: 400;\">Do You Need a Tow or Just Roadside Assistance?</span></h2>\n<b>Usually roadside assistance:</b><span style=\"font-weight: 400;\"> a dead battery, a flat tire, running out of fuel or being locked out. These can often be handled on scene with our</span><a href=\"https://www.jamiedavistowing.com/roadside-assistance/\"> <span style=\"font-weight: 400;\">roadside assistance</span></a><span style=\"font-weight: 400;\"> service.</span>\n\n<b>Usually a tow:</b><span style=\"font-weight: 400;\"> a mechanical failure that leaves the vehicle undrivable, a collision, or a breakdown somewhere too dangerous to work on. In those cases you need a</span><a href=\"https://www.jamiedavistowing.com/towing-services/\"> <span style=\"font-weight: 400;\">24/7 towing service</span></a><span style=\"font-weight: 400;\">.</span>\n\n<span style=\"font-weight: 400;\">If you’re not sure which applies, describe what happened and let dispatch make the call. If you’re on a bike, our guide to</span><a href=\"https://www.jamiedavistowing.com/flatbed-towing-services/?utm_source=chatgpt.com\"> <span style=\"font-weight: 400;\">motorcycle towing</span></a><span style=\"font-weight: 400;\"> covers what’s different. For what affects the price of a tow, see our guide to</span><a href=\"https://www.jamiedavistowing.com/blog/tow-truck-cost-bc/\"> <span style=\"font-weight: 400;\">tow truck costs in BC</span></a><span style=\"font-weight: 400;\">.</span>\n<h2><span style=\"font-weight: 400;\">Broken Down Right Now? Help on the Coquihalla, Trans-Canada and Beyond</span></h2>\n<span style=\"font-weight: 400;\">Jamie Davis Towing dispatches 24/7 from our yards in</span><a href=\"https://www.jamiedavistowing.com/hope-towing/\"> <span style=\"font-weight: 400;\">Hope</span></a><span style=\"font-weight: 400;\"> and</span><a href=\"https://www.jamiedavistowing.com/golden-towing-company/\"> <span style=\"font-weight: 400;\">Golden</span></a><span style=\"font-weight: 400;\">. That covers drivers on the Coquihalla, the Fraser Canyon, and the Trans-Canada through Rogers Pass and the Kicking Horse Canyon. </span>\n\n<span style=\"font-weight: 400;\">Call </span><a href=\"tel:1.877.869.8440\"><span style=\"font-weight: 400;\">Jamie Davis Towing’s emergency line at 1-877-869-8440</span></a><span style=\"font-weight: 400;\"> any time, day or night. Or</span><a href=\"https://www.jamiedavistowing.com/contact-us/\"> <span style=\"font-weight: 400;\">see our contact page</span></a><span style=\"font-weight: 400;\"> for location-specific information.</span>",
+        "typography_typography": "custom",
+        "typography_font_family": "Roboto",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 14,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 14,
+         "sizes": []
+        },
+        "typography_font_weight": "300",
+        "typography_font_style": "normal",
+        "typography_line_height": {
+         "unit": "px",
+         "size": 14,
+         "sizes": []
+        },
+        "typography_line_height_tablet": {
+         "unit": "em",
+         "size": 1,
+         "sizes": []
+        },
+        "typography_line_height_mobile": {
+         "unit": "em",
+         "size": 1,
+         "sizes": []
+        },
+        "pa_condition_repeater": [],
+        "premium_tooltip_text": "Hi, I'm a global tooltip.",
+        "premium_tooltip_position": "top,bottom",
+        "__globals__": {
+         "text_color": "globals/colors?id=secondary"
+        }
+       },
+       "children_count": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "address": "af86bef",
+   "type": "section",
+   "settings": {
+    "premium_tooltip_text": "Hi, I'm a global tooltip.",
+    "premium_tooltip_position": "top,bottom",
+    "ma_el_slider_delay": "5000",
+    "pa_condition_repeater": []
+   },
+   "children_count": 1,
+   "children": [
+    {
+     "address": "0cb8f3c",
+     "type": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null,
+      "ma_el_slider_delay": "5000",
+      "pa_condition_repeater": [],
+      "premium_tooltip_text": "Hi, I'm a global tooltip.",
+      "premium_tooltip_position": "top,bottom"
+     },
+     "children_count": 1,
+     "children": [
+      {
+       "address": "3a6c75e",
+       "type": "heading",
+       "text": "Frequently Asked Questions",
+       "settings": {
+        "title": "<b>Frequently Asked Questions</b>",
+        "pa_condition_repeater": [],
+        "premium_tooltip_text": "Hi, I'm a global tooltip.",
+        "premium_tooltip_position": "top,bottom"
+       },
+       "children_count": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "address": "59df389",
+   "type": "section",
+   "settings": {
+    "premium_tooltip_text": "Hi, I'm a global tooltip.",
+    "premium_tooltip_position": "top,bottom",
+    "ma_el_slider_delay": "5000",
+    "pa_condition_repeater": []
+   },
+   "children_count": 1,
+   "children": [
+    {
+     "address": "03bdf2b",
+     "type": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null,
+      "ma_el_slider_delay": "5000",
+      "pa_condition_repeater": [],
+      "premium_tooltip_text": "Hi, I'm a global tooltip.",
+      "premium_tooltip_position": "top,bottom"
+     },
+     "children_count": 1,
+     "children": [
+      {
+       "address": "72479a7",
+       "type": "ma-advanced-accordion",
+       "lists": [
+        {
+         "list": "tabs",
+         "label": "",
+         "items": [
+          {
+           "item": "86a3824",
+           "label": "Is it safer to stay in your car or get out after a highway breakdown?"
+          },
+          {
+           "item": "d4375fa",
+           "label": "Should I call 911 if my car breaks down?"
+          },
+          {
+           "item": "6732ad7",
+           "label": "Can I stop in a brake check or chain-up area if my car breaks down?"
+          },
+          {
+           "item": "d839b00",
+           "label": "What should I keep in my car for a highway breakdown?"
+          },
+          {
+           "item": "acc33c0",
+           "label": "How do I check BC highway conditions?"
+          },
+          {
+           "item": "d4214d9",
+           "label": "Is there cell service on the Coquihalla?"
+          },
+          {
+           "item": "2b3fed8",
+           "label": "What should I do if I have no cell signal after a breakdown?"
+          },
+          {
+           "item": "24833e3",
+           "label": "When are winter tires required on BC highways?"
+          },
+          {
+           "item": "c28c05f",
+           "label": "Is a breakdown a towing call or a roadside assistance call?"
+          }
+         ]
+        }
+       ],
+       "settings": {
+        "tabs": [
+         {
+          "tab_title": "Is it safer to stay in your car or get out after a highway breakdown?",
+          "_id": "86a3824",
+          "accordion_content": "<p><span style=\"font-weight: 400;\">On a busy highway, staying inside with your seatbelt on is almost always safer. Only get out if staying is more dangerous and there’s a safer area away from traffic. Be certain no traffic is coming before you step out, and exit on the side away from traffic.</span></p>"
+         },
+         {
+          "tab_title": "Should I call 911 if my car breaks down?",
+          "_id": "d4375fa",
+          "accordion_content": "<p><span style=\"font-weight: 400;\">Call 911 if anyone is hurt, there’s a fire or collision, your vehicle is in a live lane, or you’re stranded in severe weather. For a routine breakdown, call a towing or roadside assistance provider.</span></p>"
+         },
+         {
+          "tab_title": "Can I stop in a brake check or chain-up area if my car breaks down?",
+          "_id": "6732ad7",
+          "accordion_content": "<p><span style=\"font-weight: 400;\">If you can reach one safely, yes since it gets you off the highway. Pull as far forward and out of the way as you can, since heavy trucks are required to stop at brake check areas.</span></p>"
+         },
+         {
+          "_id": "d839b00",
+          "tab_title": "What should I keep in my car for a highway breakdown?",
+          "accordion_content": "<p><span style=\"font-weight: 400;\">A reflective vest, warning triangles or flares, a charged phone and backup battery, a blanket and warm layers, water, snacks and a flashlight, plus winter supplies in the colder months.</span></p>"
+         },
+         {
+          "_id": "acc33c0",
+          "tab_title": "How do I check BC highway conditions?",
+          "accordion_content": "<p><span style=\"font-weight: 400;\">DriveBC provides current road conditions, closures and incidents for BC highways.</span></p>"
+         },
+         {
+          "_id": "d4214d9",
+          "tab_title": "Is there cell service on the Coquihalla?",
+          "accordion_content": "<p><span style=\"font-weight: 400;\">Coverage is available along much of the route, but there are long stretches with weak or no signal depending on your carrier. Keep your phone charged and carry a backup battery.</span></p>"
+         },
+         {
+          "_id": "2b3fed8",
+          "tab_title": "What should I do if I have no cell signal after a breakdown?",
+          "accordion_content": "<p><span style=\"font-weight: 400;\">Stay with your vehicle, keep your hazards on, and stay warm. A stopped vehicle is easier for passing drivers or highway patrol to spot than a person on foot.</span></p>"
+         },
+         {
+          "_id": "24833e3",
+          "tab_title": "When are winter tires required on BC highways?",
+          "accordion_content": "<p><span style=\"font-weight: 400;\">On most BC routes, from October 1 to April 30. On select highways outside mountain passes and high-snowfall areas, the requirement ends March 31.</span></p>"
+         },
+         {
+          "_id": "c28c05f",
+          "tab_title": "Is a breakdown a towing call or a roadside assistance call?",
+          "accordion_content": "<p><span style=\"font-weight: 400;\">Dead batteries, flat tires, lockouts and empty fuel tanks are usually roadside assistance calls. An undrivable vehicle or an unsafe location usually means a tow.</span></p>"
+         }
+        ],
+        "pa_condition_repeater": [],
+        "premium_tooltip_text": "Hi, I'm a global tooltip.",
+        "premium_tooltip_position": "top,bottom"
+       },
+       "children_count": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "slug_before": "blog-highway-breakdown-safety-bc"
+}

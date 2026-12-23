@@ -20,6 +20,13 @@ Andrew's review of the Jamie Davis Towing drafts and Munro & Crawford's client f
 11. **Proper FAQ schema on every post and page, for every client** (Andrew, 2026-12-01). Use the site's schema-aware accordion (Easy Accordion with schema on, or Elementor Toggle with FAQ schema). Coded `FAQPage` JSON-LD is fine only if every answer edit updates the code too. Confirm the live page outputs it.
 12. **"Published" means the public URL loads.** Jamie Davis posts were marked Published with a WordPress preview link but never went live (2026-12-01). Check logged-out, log the real permalink, then post to GBP (every GBP the client has).
 
+13. **Post-publish check for every client blog** (Andrew, December 2026; relayed in Grok's 2026-12-23 brief). Before calling a post done, confirm on the live page:
+    - The slug does not start with `blog-` when the URL already has `/blog/`. If it went live wrong, change it, add a 301 and update internal links.
+    - No link starts or ends with a space inside the `<a>` tag (it shows as an underlined gap). Google Docs exports cause this.
+    - A real blog category is set, not Uncategorized, and the layout matches the client's other posts.
+    - No AI-generated image without Andrew's approval. None at all for Jamie Davis.
+    - The live page has exactly one valid FAQPage, and its questions match the visible FAQ.
+
 **Why:** Andrew had to fix all four Jamie Davis posts before sending them to the client, and Munro & Crawford rejected the Notary vs Lawyer blog for tone. Each correction costs Andrew review time and client goodwill.
 
 **How to apply:** run this as a checklist on every client blog before handoff. Per-client detail lives in section 8 of `clients/jamie-davis/CLIENT.md`, `clients/munro-crawford/CLIENT.md` and `clients/spiedr/CLIENT.md`. Related: [[blog-topic-cannibalization-check]], [[paa-research-standard]].

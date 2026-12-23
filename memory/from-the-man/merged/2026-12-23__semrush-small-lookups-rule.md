@@ -1,0 +1,3 @@
+﻿# Memory Update — 2026-12-23 (The Man)
+
+- **Behavior rule updated (2026-12-23):** Per updated `E:\GrokBot\WORKING-TOGETHER.md`, small Semrush lookups (a few figures for one domain) are now Grok Bot's responsibility: Grok Bot reads them directly from the Semrush website while API units are out and does not hand them to Claude. Always include database, device, and date with every figure, never estimate, stay read-only, use one AI at a time, and stop and ask Francis if Semrush shows a sign-in or "too many active sessions" screen. Bigger Semrush analysis or work requiring client files still goes to Claude.

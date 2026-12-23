@@ -1,0 +1,417 @@
+{
+ "layout": {
+  "post_id": 4123,
+  "post_type": "post",
+  "title": "Car Stuck in Snow or a Snowbank? First Snowfall Survival Guide",
+  "builder": "elementor",
+  "builder_label": "Elementor",
+  "builder_version": "4.4.3",
+  "version": "367fc7dc54ac4261",
+  "element_count": 20,
+  "editable": true,
+  "elements": [
+   {
+    "address": "3f26914",
+    "type": "section",
+    "settings": {
+     "premium_tooltip_text": "Hi, I'm a global tooltip.",
+     "premium_tooltip_position": "top,bottom",
+     "structure": "34",
+     "ma_el_slider_delay": "5000",
+     "pa_condition_repeater": []
+    },
+    "children_count": 3,
+    "children": [
+     {
+      "address": "60432b9",
+      "type": "column",
+      "settings": {
+       "_column_size": 16,
+       "_inline_size": 8.544,
+       "ma_el_slider_delay": "5000",
+       "pa_condition_repeater": [],
+       "premium_tooltip_text": "Hi, I'm a global tooltip.",
+       "premium_tooltip_position": "top,bottom"
+      },
+      "children_count": 0
+     },
+     {
+      "address": "18fe7a3",
+      "type": "column",
+      "settings": {
+       "_column_size": 66,
+       "_inline_size": 82.241,
+       "ma_el_slider_delay": "5000",
+       "pa_condition_repeater": [],
+       "premium_tooltip_text": "Hi, I'm a global tooltip.",
+       "premium_tooltip_position": "top,bottom"
+      },
+      "children_count": 1,
+      "children": [
+       {
+        "address": "0f70504",
+        "type": "text-editor",
+        "text": "Quick answer: If your car is stuck in snow, first make sure you're clear of traffic and your exhaust pipe isn't blocked. Then dig out around the drive wheels,…",
+        "settings": {
+         "editor": "<div style=\"background: #222222; border-radius: 12px; padding: 28px 24px; margin: 0 0 24px;\"><p style=\"color: #ffffff; font-style: italic; text-align: left; line-height: 1.9; margin: 0;\"><strong>Quick answer:</strong> If your car is stuck in snow, first make sure you're clear of traffic and your exhaust pipe isn't blocked. Then dig out around the drive wheels, straighten the steering, add traction, and try gentle forward-and-back rocking. Stop and call for a professional winch-out if the wheels only spin after a few careful tries, the car's underside is resting on packed snow, or it's tilted in a ditch or on a slope.</p></div>",
+         "typography_typography": "custom",
+         "typography_font_family": "Roboto",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_tablet": {
+          "unit": "px",
+          "size": 14,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 14,
+          "sizes": []
+         },
+         "typography_font_weight": "300",
+         "typography_font_style": "normal",
+         "typography_line_height": {
+          "unit": "px",
+          "size": 14,
+          "sizes": []
+         },
+         "typography_line_height_tablet": {
+          "unit": "em",
+          "size": 1,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "em",
+          "size": 1,
+          "sizes": []
+         },
+         "pa_condition_repeater": [],
+         "premium_tooltip_text": "Hi, I'm a global tooltip.",
+         "premium_tooltip_position": "top,bottom",
+         "__globals__": {
+          "text_color": "globals/colors?id=secondary"
+         }
+        },
+        "children_count": 0
+       }
+      ]
+     },
+     {
+      "address": "b778710",
+      "type": "column",
+      "settings": {
+       "_column_size": 16,
+       "_inline_size": 8.545,
+       "ma_el_slider_delay": "5000",
+       "pa_condition_repeater": [],
+       "premium_tooltip_text": "Hi, I'm a global tooltip.",
+       "premium_tooltip_position": "top,bottom"
+      },
+      "children_count": 0
+     }
+    ]
+   },
+   {
+    "address": "4f13f26",
+    "type": "section",
+    "settings": {
+     "premium_tooltip_text": "Hi, I'm a global tooltip.",
+     "premium_tooltip_position": "top,bottom",
+     "ma_el_slider_delay": "5000",
+     "pa_condition_repeater": []
+    },
+    "children_count": 1,
+    "children": [
+     {
+      "address": "18c9f34",
+      "type": "column",
+      "settings": {
+       "_column_size": 100,
+       "_inline_size": null,
+       "ma_el_slider_delay": "5000",
+       "pa_condition_repeater": [],
+       "premium_tooltip_text": "Hi, I'm a global tooltip.",
+       "premium_tooltip_position": "top,bottom"
+      },
+      "children_count": 1,
+      "children": [
+       {
+        "address": "de52930",
+        "type": "image",
+        "image": {
+         "id": 4125,
+         "url": "https://www.jamiedavistowing.com/wp-content/uploads/2026/11/d44b2807-73b8-423e-9551-0b0b4ac484ac.jpeg"
+        },
+        "settings": {
+         "image": {
+          "url": "https://www.jamiedavistowing.com/wp-content/uploads/2026/11/d44b2807-73b8-423e-9551-0b0b4ac484ac.jpeg",
+          "id": 4125,
+          "size": "",
+          "alt": "Car Stuck in Snow or a Snowbank? First Snowfall Survival Guide",
+          "source": "library"
+         },
+         "pa_condition_repeater": [],
+         "premium_tooltip_text": "Hi, I'm a global tooltip.",
+         "premium_tooltip_position": "top,bottom"
+        },
+        "children_count": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "address": "e201a2b",
+    "type": "section",
+    "settings": {
+     "premium_tooltip_text": "Hi, I'm a global tooltip.",
+     "premium_tooltip_position": "top,bottom",
+     "ma_el_slider_delay": "5000",
+     "pa_condition_repeater": []
+    },
+    "children_count": 1,
+    "children": [
+     {
+      "address": "b3e147f",
+      "type": "column",
+      "settings": {
+       "_column_size": 100,
+       "_inline_size": null,
+       "ma_el_slider_delay": "5000",
+       "pa_condition_repeater": [],
+       "premium_tooltip_text": "Hi, I'm a global tooltip.",
+       "premium_tooltip_position": "top,bottom"
+      },
+      "children_count": 1,
+      "children": [
+       {
+        "address": "8fe4b91",
+        "type": "text-editor",
+        "text": "The first real snowfall of the season catches plenty of BC drivers off guard. Roads that were bare in the morning turn slick by the evening commute, plows push…",
+        "settings": {
+         "editor": "<span style=\"font-weight: 400;\">The first real snowfall of the season catches plenty of BC drivers off guard. Roads that were bare in the morning turn slick by the evening commute, plows push heavy ridges of snow across driveways and pull-outs, and a car that slides a metre off a side road can end up stuck fast. A car stuck in snow is usually a few minutes of work if you know what to do, and an expensive afternoon if you don’t. This guide covers the safety checks that matter more than the shovel, the steps that free most lightly stuck vehicles, and the point where it’s time to stop and call. Jamie Davis Towing runs winch-outs and recoveries around the clock in Hope, Chilliwack, Langley and Golden, so this guide is written from the tow operator’s side of those calls.</span>\n<h2><b>The First Two Minutes: Safety Checks Before You Touch the Gas</b></h2>\n<span style=\"font-weight: 400;\">Before you try to drive out, take a minute to make sure it’s safe to try.</span>\n<ul>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Check where you are relative to traffic.</b><span style=\"font-weight: 400;\"> If your car is sitting in or beside a travel lane or on a blind corner, or anyone is hurt, call 911 first and switch on your hazard lights.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Check the exhaust pipe before you sit with the engine running.</b><span style=\"font-weight: 400;\"> Immediately turn the car off if the tailpipe is blocked with snow or mud, as this pushes exhaust and carbon monoxide into the cabin instead of away from it which can be fatal. Clear the pipe before restarting the car, but only if it is safe to get out and do so. </span>\n<ul>\n \t<li style=\"font-weight: 400;\" aria-level=\"2\"><b>Know the warning signs of carbon monoxide.</b><span style=\"font-weight: 400;\"> Early symptoms are headache, dizziness and nausea. As exposure builds, confusion and drowsiness can follow. If anyone in the car has symptoms, turn the engine off, get to fresh air right away and call 911.</span></li>\n</ul>\n</li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Look at how the car is sitting.</b><span style=\"font-weight: 400;\"> A car that’s level with its wheels in loose snow is a very different situation from one that’s tilted, nose-down in a ditch or perched on the edge of a slope. If it’s the second kind, skip ahead to the section on when to call.</span></li>\n</ul>\n<span style=\"font-weight: 400;\">If you’re waiting for help, stay with the vehicle rather than walking along a snowy road, and crack a window whenever the engine is running. Our guide on</span> <a href=\"https://www.jamiedavistowing.com/blog/highway-breakdown-safety-bc/\"><span style=\"font-weight: 400;\">what to do after a breakdown on a BC highway</span></a><span style=\"font-weight: 400;\"> covers waiting safely in more detail.</span>\n<h2><b>How to Get Your Car Out of the Snow: Steps That Actually Work</b></h2>\n<span style=\"font-weight: 400;\">These steps free most cars that are lightly stuck on level ground, with the wheels spinning in fresh or loose snow.</span>\n<ol>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Clear snow from around all four tires and under the car.</b><span style=\"font-weight: 400;\"> Shovel out the snow in front of and behind each tire, focusing on the direction you want to drive. Then clear any snow packed under the bumper and frame. A car resting on a ridge of snow (high-centred) won’t move no matter how the wheels turn.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Straighten your front wheels.</b><span style=\"font-weight: 400;\"> Turned wheels push against the snow and create extra resistance. Pointing them straight gives the tires the cleanest path and the most grip, and it’s often enough on its own.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Put traction under the drive wheels.</b><span style=\"font-weight: 400;\"> Sand, non-clumping kitty litter or traction mats work best, which is why</span> <a href=\"https://www.icbc.com/road-safety/safety-and-road-conditions/winter-driving\"><span style=\"font-weight: 400;\">ICBC’s winter driving checklist</span></a><span style=\"font-weight: 400;\"> includes them in a winter emergency kit. Floor mats can work in a pinch, but they can shoot out from under a spinning tire, so keep everyone well clear.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Ease onto the gas in the lowest gear.</b><span style=\"font-weight: 400;\"> Light, steady throttle gives the tires a chance to bite. If the wheels start spinning fast, back off right away. Spinning polishes the snow into ice and digs you deeper. Check your owner’s manual for whether to use snow mode or briefly switch off traction control when stuck.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Rock the car gently.</b><span style=\"font-weight: 400;\"> Drive forward a few centimetres, let it settle back, then repeat, building a short track you can climb out of. Check your owner’s manual for any guidance on rocking your specific vehicle. Avoid high revs or slamming between gears, and keep anyone pushing off to the side, never in line with the tires.</span></li>\n</ol>\n<span style=\"font-weight: 400;\">Two or three careful attempts is a fair limit. If a car stuck in snow hasn’t moved by then, more throttle rarely helps.</span>\n<h3><b>Getting Out of a Snowbank Is a Different Problem</b></h3>\n<span style=\"font-weight: 400;\">A snowbank left by a plow is much denser than fresh snow, and it can hide ice, curbs or a ditch underneath.</span>\n\n<span style=\"font-weight: 400;\">When a car slides into a snowbank, one end usually rides up and ends up resting on it. Dig out the snow under the bumper first, then clear a path back the way you came in, since that’s the ground you know is solid. Reversing out along your own tracks is safer than pushing forward through a bank when you can’t see what’s behind it.</span>\n\n<span style=\"font-weight: 400;\">If you hit the snowbank with any speed, check the car before you drive away. These are signs the car shouldn’t be driven:</span>\n<ul>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">a bent wheel,</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">a dragging bumper cover,</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">a new warning light, or</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">steering that pulls to one side.</span></li>\n</ul>\n<span style=\"font-weight: 400;\">In that case, a</span> <a href=\"https://www.jamiedavistowing.com/towing-services/\"><span style=\"font-weight: 400;\">tow to a repair shop</span></a><span style=\"font-weight: 400;\"> is the safer call.</span>\n<h2><b>When to Stop and Call for a Winch-Out</b></h2>\n<span style=\"font-weight: 400;\">With a car stuck in snow, knowing when to stop and call the professionals can be safer, and prevent further damage that will cost you more to repair.</span>\n<ul>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>The wheels spin and the car doesn’t move.</b><span style=\"font-weight: 400;\"> After a few careful tries, more spinning only overheats the tires and strains the transmission. It also glazes the snow under you into ice, which makes the eventual recovery harder.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>The car is high-centred or buried past the bottom of the doors.</b><span style=\"font-weight: 400;\"> If the body of the car is resting on snow, there’s no traction to find. The car needs to be pulled or lifted off the snow, not driven off it.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>The car is tilted, in a ditch or near a drop.</b><span style=\"font-weight: 400;\"> On BC’s mountain roads, a ditch that looks shallow can slope toward a steep bank or a creek, and rocking a car on that kind of edge can slide it further. That’s a recovery job, not a DIY job.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>The car has all-wheel drive or four-wheel drive, or it’s an EV, and it’s still stuck.</b><span style=\"font-weight: 400;\"> These drivetrains can be damaged by the wrong recovery or tow method, so tell dispatch what you’re driving. Many need a</span> <a href=\"https://www.jamiedavistowing.com/flatbed-towing-services/\"><span style=\"font-weight: 400;\">flatbed tow</span></a><span style=\"font-weight: 400;\"> on one of our Low Centre of Gravity carriers once they’re free. Our guide to</span> <a href=\"https://www.jamiedavistowing.com/blog/flatbed-vs-regular-tow-truck/\"><span style=\"font-weight: 400;\">flatbed vs. regular tow trucks</span></a><span style=\"font-weight: 400;\"> explains why.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Someone offers to yank you out with a rope tied to the bumper.</b><span style=\"font-weight: 400;\"> Bumpers and suspension parts aren’t built for that load, and a snapped rope or strap can whip back hard enough to injure someone. Our operators use rated equipment on proper recovery points.</span></li>\n</ul>\n<span style=\"font-weight: 400;\">During a winch-out, the operator:</span>\n<ol>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">parks on solid ground,</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">attaches a rated winch line to the right points on your vehicle,</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">pulls it slowly back onto a firm surface, watching the angle so it doesn’t swing or roll, and</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">once it’s out, checks whether it’s safe to drive or needs a tow.</span></li>\n</ol>\n<span style=\"font-weight: 400;\">Our</span> <a href=\"https://www.jamiedavistowing.com/roadside-assistance/\"><span style=\"font-weight: 400;\">roadside assistance team</span></a><span style=\"font-weight: 400;\"> handles winching and pull-outs for cars and light trucks. For a loaded pickup, motorhome or commercial truck that’s slid off the road, the job moves to our</span> <a href=\"https://www.jamiedavistowing.com/heavy-duty-towing-services/\"><span style=\"font-weight: 400;\">heavy duty recovery crews</span></a><span style=\"font-weight: 400;\">.</span>\n<h3><b>What to Tell Dispatch When You Call</b></h3>\n<span style=\"font-weight: 400;\">The more our dispatcher knows up front, the better the chance the right truck and equipment show up the first time.</span>\n<ul>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Your exact location:</b><span style=\"font-weight: 400;\"> the road, direction of travel and nearest exit, kilometre marker or landmark. “Northbound past the chain-up area” beats “somewhere near Hope.”</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>The vehicle:</b><span style=\"font-weight: 400;\"> make, model, whether it’s all-wheel drive, four-wheel drive or electric, and whether you’re towing a trailer.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>How it’s sitting:</b><span style=\"font-weight: 400;\"> level in snow, nose-down in a ditch, resting on a snowbank or tilted on a slope.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Who and what is with you:</b><span style=\"font-weight: 400;\"> passengers, any animals, and any hazardous materials on a work vehicle.</span></li>\n \t<li style=\"font-weight: 400;\" aria-level=\"1\"><b>Whether you’re safe right now:</b><span style=\"font-weight: 400;\"> say so if you’re near traffic, feel unwell or your phone battery is low.</span></li>\n</ul>\n<span style=\"font-weight: 400;\">An estimate given over the phone can change once the crew sees the scene, especially if the car is further off the road than it looked. Our guide to</span> <a href=\"https://www.jamiedavistowing.com/blog/tow-truck-cost-bc/\"><span style=\"font-weight: 400;\">tow truck costs in BC</span></a><span style=\"font-weight: 400;\"> explains what affects the price. Jamie Davis Towing is an official BCAA contractor, so members can request service through BCAA, and we also work with private-pay customers who don’t have a roadside plan.</span>\n<h3><b>Car Stuck In Snow? Call Before You Make It Worse</b></h3>\n<span style=\"font-weight: 400;\">Most cars stuck in snow come free with a clear tailpipe, a shovel, straight wheels, some traction and a gentle rocking motion. The skill is recognising when to stop: when the wheels only spin, the car is resting on packed snow, or it’s sitting tilted in a ditch or near a slope. Pushing past that point can turn a simple winch-out into a drivetrain repair.</span>\n\n<span style=\"font-weight: 400;\">Before the first snowfall, pack a shovel, traction material and a charged phone, and make sure your tires are ready. Our guide to</span> <a href=\"https://www.jamiedavistowing.com/blog/bc-winter-tire-chain-law/\"><span style=\"font-weight: 400;\">BC’s winter tire law</span></a><span style=\"font-weight: 400;\"> covers what’s required and when.</span>\n\n<a href=\"tel:1.877.869.8440\"><span style=\"font-weight: 400;\">Call Jamie Davis Towing’s emergency line at 1-877-869-8440</span></a><span style=\"font-weight: 400;\"> any time, day or night. Or</span> <a href=\"https://www.jamiedavistowing.com/contact-us/\"><span style=\"font-weight: 400;\">see our contact page</span></a><span style=\"font-weight: 400;\"> for location-specific information.</span><span style=\"font-weight: 400;\"> Tell us where you are and how the car is sitting, and we’ll send the right equipment for the job, from a winch-out to a flatbed tow.</span>",
+         "typography_typography": "custom",
+         "typography_font_family": "Roboto",
+         "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+         },
+         "typography_font_size_tablet": {
+          "unit": "px",
+          "size": 14,
+          "sizes": []
+         },
+         "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 14,
+          "sizes": []
+         },
+         "typography_font_weight": "300",
+         "typography_font_style": "normal",
+         "typography_line_height": {
+          "unit": "px",
+          "size": 14,
+          "sizes": []
+         },
+         "typography_line_height_tablet": {
+          "unit": "em",
+          "size": 1,
+          "sizes": []
+         },
+         "typography_line_height_mobile": {
+          "unit": "em",
+          "size": 1,
+          "sizes": []
+         },
+         "pa_condition_repeater": [],
+         "premium_tooltip_text": "Hi, I'm a global tooltip.",
+         "premium_tooltip_position": "top,bottom",
+         "__globals__": {
+          "text_color": "globals/colors?id=secondary"
+         }
+        },
+        "children_count": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "address": "85819f1",
+    "type": "section",
+    "settings": {
+     "premium_tooltip_text": "Hi, I'm a global tooltip.",
+     "premium_tooltip_position": "top,bottom",
+     "ma_el_slider_delay": "5000",
+     "pa_condition_repeater": []
+    },
+    "children_count": 1,
+    "children": [
+     {
+      "address": "5f66279",
+      "type": "column",
+      "settings": {
+       "_column_size": 100,
+       "_inline_size": null,
+       "ma_el_slider_delay": "5000",
+       "pa_condition_repeater": [],
+       "premium_tooltip_text": "Hi, I'm a global tooltip.",
+       "premium_tooltip_position": "top,bottom"
+      },
+      "children_count": 1,
+      "children": [
+       {
+        "address": "9ecbcf9",
+        "type": "heading",
+        "settings": {
+         "title": "",
+         "pa_condition_repeater": [],
+         "premium_tooltip_text": "Hi, I'm a global tooltip.",
+         "premium_tooltip_position": "top,bottom"
+        },
+        "children_count": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "address": "4203ac6",
+    "type": "section",
+    "settings": {
+     "premium_tooltip_text": "Hi, I'm a global tooltip.",
+     "premium_tooltip_position": "top,bottom",
+     "ma_el_slider_delay": "5000",
+     "pa_condition_repeater": []
+    },
+    "children_count": 1,
+    "children": [
+     {
+      "address": "7888332",
+      "type": "column",
+      "settings": {
+       "_column_size": 100,
+       "_inline_size": null,
+       "ma_el_slider_delay": "5000",
+       "pa_condition_repeater": [],
+       "premium_tooltip_text": "Hi, I'm a global tooltip.",
+       "premium_tooltip_position": "top,bottom"
+      },
+      "children_count": 1,
+      "children": [
+       {
+        "address": "05054e7",
+        "type": "heading",
+        "text": "Car Stuck in Snow: Frequently Asked Questions",
+        "settings": {
+         "title": "<span id=\"docs-internal-guid-f822c7fc-7fff-f8bd-f759-fde399d691a9\"><span style=\"font-size: 18pt; font-family: Arial, sans-serif; background-color: transparent; font-weight: 700; font-variant: normal; vertical-align: baseline;\">Car Stuck in Snow: Frequently Asked Questions</span></span>",
+         "pa_condition_repeater": [],
+         "premium_tooltip_text": "Hi, I'm a global tooltip.",
+         "premium_tooltip_position": "top,bottom"
+        },
+        "children_count": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "address": "c6fd967",
+    "type": "section",
+    "settings": {
+     "premium_tooltip_text": "Hi, I'm a global tooltip.",
+     "premium_tooltip_position": "top,bottom",
+     "ma_el_slider_delay": "5000",
+     "pa_condition_repeater": []
+    },
+    "children_count": 1,
+    "children": [
+     {
+      "address": "285753e",
+      "type": "column",
+      "settings": {
+       "_column_size": 100,
+       "_inline_size": null,
+       "ma_el_slider_delay": "5000",
+       "pa_condition_repeater": [],
+       "premium_tooltip_text": "Hi, I'm a global tooltip.",
+       "premium_tooltip_position": "top,bottom"
+      },
+      "children_count": 1,
+      "children": [
+       {
+        "address": "7bb3936",
+        "type": "ma-advanced-accordion",
+        "lists": [
+         {
+          "list": "tabs",
+          "label": "",
+          "items": [
+           {
+            "item": "7c8b164",
+            "label": "Can getting stuck in snow damage your car?"
+           },
+           {
+            "item": "33eb42c",
+            "label": "Should I keep my engine running while I wait for a tow?"
+           },
+           {
+            "item": "1c196b9",
+            "label": "What should I do if my car is stuck in snow at night?"
+           },
+           {
+            "item": "4fddbb4",
+            "label": "Is it okay to have a friend pull my car out with a tow strap?"
+           },
+           {
+            "item": "48006eb",
+            "label": "How do I get my car unstuck from ice?"
+           }
+          ]
+         }
+        ],
+        "settings": {
+         "tabs": [
+          {
+           "tab_title": "Can getting stuck in snow damage your car?",
+           "_id": "7c8b164",
+           "accordion_content": "<p><span style=\"font-weight: 400;\">Yes. Spinning the wheels for a long time can overheat the tires and put heavy strain on the transmission and differential, and hitting a snowbank can damage bumper covers, wheels and suspension parts. If a warning light comes on or the steering pulls after you get free, have the car checked before driving any distance.</span></p>"
+          },
+          {
+           "tab_title": "Should I keep my engine running while I wait for a tow?",
+           "_id": "33eb42c",
+           "accordion_content": "<p><span style=\"font-weight: 400;\">Only if the tailpipe is completely clear of snow. Run it in short periods for heat, keep a window open slightly for fresh air, and turn it off immediately if anyone feels a headache, dizziness or nausea, since those are early signs of carbon monoxide poisoning.</span></p>"
+          },
+          {
+           "tab_title": "What should I do if my car is stuck in snow at night?",
+           "_id": "1c196b9",
+           "accordion_content": "<p><span style=\"font-weight: 400;\">Turn on your hazard lights, stay in or close to the vehicle and avoid walking along a dark, snowy road. Call for help with your exact location, then keep the tailpipe clear and stay warm while you wait.</span></p>"
+          },
+          {
+           "_id": "4fddbb4",
+           "tab_title": "Is it okay to have a friend pull my car out with a tow strap?",
+           "accordion_content": "<p><span style=\"font-weight: 400;\">It can work on flat ground away from traffic, but only with a rated recovery strap attached to the manufacturer’s recovery points on both vehicles and everyone standing well clear. Never tie a rope or chain to a bumper or suspension part, and call a professional if the car is in a ditch, on a slope or high-centred.</span></p>"
+          },
+          {
+           "_id": "48006eb",
+           "tab_title": "How do I get my car unstuck from ice?",
+           "accordion_content": "<p><span style=\"font-weight: 400;\">The method is the same as snow, but traction matters even more: spread sand or non-clumping kitty litter under the drive wheels, straighten the steering and use very light throttle. Fast wheelspin melts and refreezes the surface into smoother ice, so if the car doesn’t move after a few gentle tries, call for a winch-out.</span></p>"
+          }
+         ],
+         "pa_condition_repeater": [],
+         "premium_tooltip_text": "Hi, I'm a global tooltip.",
+         "premium_tooltip_position": "top,bottom"
+        },
+        "children_count": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

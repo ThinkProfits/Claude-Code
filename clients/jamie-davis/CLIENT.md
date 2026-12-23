@@ -222,6 +222,9 @@ Full detail is in [keywords.md](keywords.md) (2026-10-06).
 - Featured/body **images from the client's own site** until new photos arrive.
 - Include the **Quick Answer** block near the top.
 - FAQs: **Elementor Toggle widget with FAQ schema enabled**, FAQ titles as **H3**. Not the Advanced Accordion (it can't output FAQ schema).
+- **Images: no AI-generated images on this site** (Andrew, December 2026). If there is no approved photo, leave the spot empty. Check the featured image too, since it becomes the social share image.
+- **Slug:** never start it with `blog-`; the URL already has `/blog/`. If it went live wrong, change it and confirm the 301.
+- **Links:** keep spaces outside the `<a>` tag, or they show as underlined gaps.
 
 **Accuracy and drafting rules** (Andrew's review of the Motorcycle Towing, Breakdown Safety, Winter Tire Law and Car Stuck in Snow drafts, 2026-10-29)
 - **Every external fact needs a source, linked on first mention.** No unsourced stats, rules or claims. Several were wrong or invented.
@@ -359,7 +362,8 @@ Full detail is in [keywords.md](keywords.md) (2026-10-06).
 **Waiting on us (Andrew, 2026-12-01)**
 - [ ] GBP posts for /blog/motorcycle-towing/, /blog/highway-breakdown-safety-bc/ and /blog/bc-winter-tire-chain-law/ on **both** GBPs (Hope and Golden). The Golden profile is not in the automation pipeline yet.
 - [ ] Fix the publish process (ours or Claude's) so a row is only marked Published once the public URL works.
-- [ ] November blog (Coquihalla in Winter): waiting on client approval (sent 2026-12-01).
+- [x] November blog (Coquihalla in Winter): live at `/blog/driving-coquihalla-in-winter/`. AI image, link spacing, FAQ schema and slug fixed 2026-12-23. Two real photos from the site's media library added 2026-12-23.
+- [x] October blog (post 4123): now at `/blog/car-stuck-in-snow/` with a 301. Link spacing and the 2 `utm_source=chatgpt.com` links fixed 2026-12-23. FAQ schema added the same day (5 questions). Main photo may be AI-generated: confirm with the client.
 
 **Waiting on the client**
 - [x] Approve the outstanding blogs: the client's new blog reviewer approved all four sent 2026-10-30 (only edit: mention Langley and Surrey in the motorcycle towing post). Andrew, 2026-10-31.
